@@ -1,0 +1,6 @@
+account_id,role,first_name,last_name,email,password_hash,student_id,phone,balance,admin_id,created_at
+student-001,STUDENT,Ava,Chen,student1@student.monash.edu,pbkdf2_sha256$120000$5ecc8744bb0b97683d8db037e02af2dc$c0bca6da1beb96f5f0d889014b6a750e3cba64c3c6f9622a76c6f2c664664165,10000001,0400000001,800.00,,2026-05-09T15:54:56
+student-002,STUDENT,Liam,Patel,student2@student.monash.edu,pbkdf2_sha256$120000$66fc815fda156f79ca25b03c4547f45b$bb4f33babca5bacf5111e12dab25bd08fc3c2bb174f7458751a9c7aacac44831,10000002,0400000002,1000.00,,2026-05-09T15:54:56
+student-003,STUDENT,Mia,Nguyen,student3@student.monash.edu,pbkdf2_sha256$120000$757d26782366c6b0cb5044aa1f2eaff5$64ffd1ac5dca18bda25422c7afcf3fda7028b6755f2ca70d161caa46b97cf41a,10000003,0400000003,450.00,,2026-05-09T15:54:56
+student-004,STUDENT,Noah,Singh,student4@student.monash.edu,pbkdf2_sha256$120000$899cb11cb09b8b6cb755238ada387710$c78754d6b216160ea0504a2b21d7c5d5ba3cc5e8b7896e892cb73779ca14033b,10000004,0400000004,770.00,,2026-05-09T15:54:56
+admin-001,ADMIN,Default,Admin,admin@monash.edu,pbkdf2_sha256$120000$4f83ea4f4c063d62f68c0faebfffb1a8$71bf2e558e7ca10f45d3cb3372b08edb9e18e09264f843a6833316df48d4f100,,,,A0001,2026-05-09T15:54:56

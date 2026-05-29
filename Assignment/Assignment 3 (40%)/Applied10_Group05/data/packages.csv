@@ -1,0 +1,4 @@
+package_id,student_account_id,purchased_hours,hours_remaining,price,purchased_at
+PKG-DEMO-S1-LOW,student-001,12.0,0.5,100.00,2026-05-05T15:54:56
+PKG-DEMO-S1-FULL,student-001,12.0,12.0,100.00,2026-05-07T15:54:56
+PKG-DEMO-S3-NOSHOW,student-003,12.0,11.0,100.00,2026-05-07T15:54:56

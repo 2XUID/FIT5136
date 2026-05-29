@@ -1,0 +1,3106 @@
+hey guys so we will do two videos one to
+
+
+help you um start with the Prototype if
+
+
+you're doing a text based application
+
+
+using you know one of the usability
+
+
+design principles and um for the purpose
+
+
+of this video we will use benman eight
+
+
+golden rules and then we'll do another
+
+
+video where um it's for desktop BAS
+
+
+application and you know how to use
+
+
+bench me eight golden rules there so
+
+
+first thing first we will
+
+
+create a new document so we'll create a
+
+
+new document and you know it shows you
+
+
+all of these templates I'm sure your one
+
+
+of your mentors must have highlighted
+
+
+these to
+
+
+you so uh we I just want to show you how
+
+
+to just play around
+
+
+with Lucy chart to uh maybe find what
+
+
+you're looking for if there is or even
+
+
+if it's not that's also okay because you
+
+
+know everything is there you just need
+
+
+to um be able to find it and if it's not
+
+
+then you should be able to create it so
+
+
+let's try
+
+
+while
+
+
+flow and if we try wilow we will see
+
+
+there's this mobile something similar to
+
+
+mobile this is the one that we were
+
+
+using um in the lecture and then wlow
+
+
+example and then iOS wilow so just you
+
+
+know different examples to see here and
+
+
+then if you look into the standard there
+
+
+are um sorry flow charts and then plan
+
+
+and track products visualize Technical
+
+
+Systems and then brainstorm ideas are
+
+
+organiz Pap for design UI and layouts so
+
+
+if you select design UI and layouts you
+
+
+will see all of the different templates
+
+
+that they have here some are related to
+
+
+you know designing a software some are
+
+
+not so related so they might be um the
+
+
+ones that you can use for example for to
+
+
+show the setting plan of an airplane or
+
+
+you know the layout the FL plan of a
+
+
+house or of the office and you know
+
+
+you'll see a lot more options here but
+
+
+this is where you will find all of them
+
+
+and then you can you know see which one
+
+
+you need or you can just select further
+
+
+to make it you know more accurate to
+
+
+your need and that's all the um
+
+
+templates there are related to designing
+
+
+a software some of them are for I you
+
+
+know iPhone some of them are for um
+
+
+mobile like just JN for a mobile some
+
+
+are for websites and so on
+
+
+so you can look at some of these
+
+
+examples to learn how to begin with and
+
+
+then you can you know move on from there
+
+
+to other options and so on so we will
+
+
+start with something quite simple so I
+
+
+don't really need any of these to start
+
+
+a text based application so if you
+
+
+really want to start with what we
+
+
+started during the tutorial just type
+
+
+wireflow
+
+
+and you know you'll find these examples
+
+
+and I'm just going to select the one
+
+
+which has the least amount of work so
+
+
+you know just blank and create the
+
+
+document as usual take a few seconds to
+
+
+create everything and make it ready for
+
+
+me so there's some options here where
+
+
+you can you know you can learn how to
+
+
+use all of these shapes and there's also
+
+
+a video to show you all the basic
+
+
+tutorials and examples and so on so we
+
+
+don't um need need them for this video
+
+
+so this is what you say just a you know
+
+
+a graph sheet you can obviously extend
+
+
+it so when you have more stuff to add
+
+
+you can extend the sheet so it can be
+
+
+you know can go quite
+
+
+big which is which is great so I do tend
+
+
+to make it a little bit big from the so
+
+
+that I don't keep adjusting the size of
+
+
+the the shet that I'm working on so
+
+
+again change the name so you can put
+
+
+update the name to B
+
+
+shop prototype so in this video we'll do
+
+
+how to create a b shop
+
+
+prototype um using a text
+
+
+based um application so I'll give you
+
+
+guys few pointers to begin with
+
+
+obviously I'm not going to do the whole
+
+
+thing um you should you should try to do
+
+
+it yourself for your you know
+
+
+assignment so as a team first of all we
+
+
+decide which application to design or
+
+
+develop once that's
+
+
+decided next thing we need to decide is
+
+
+what who which of the one of the guys
+
+
+are you going to use
+
+
+for um usability design principles to
+
+
+follow so for the purpose of
+
+
+this video will'll use benchman eight
+
+
+gold rules just because um well this guy
+
+
+does not require a lot of
+
+
+explanation so we'll just go with this
+
+
+one you can use either one of them there
+
+
+is no preference of one over the other
+
+
+I'm just going to use this one since in
+
+
+the lecture we did provide quite quite
+
+
+uh good examples for the Donald Normans
+
+
+so if you miss not having enough
+
+
+examples I guess you will like this
+
+
+screen names you can put screen names at
+
+
+the top that's fine so there's no no
+
+
+struct like no specific structure
+
+
+there's no set of rules that you know
+
+
+screen name should be at the top or at
+
+
+the bottom as long as when I look at
+
+
+your prior type it tells me a story with
+
+
+you know using all these kind of arrows
+
+
+and tells me how can I go from here to
+
+
+there and if you have a you know two
+
+
+options what will happen if if I select
+
+
+one option and then what will happen if
+
+
+I select two option three option and so
+
+
+on so for each of these screens if
+
+
+you're using bench n men you need to
+
+
+look into all of these rules make sure
+
+
+they U they still apply the still uh
+
+
+comply all of your screens comply to
+
+
+these rules so screen name so we'll just
+
+
+go with you know main or home screen so
+
+
+where your application will begin So
+
+
+based on how much we understand so far
+
+
+about mixure prototype the moment you
+
+
+start your shift and you start taking
+
+
+orders or you start working on you know
+
+
+if you're owner a manager you
+
+
+start uh you need to do something the
+
+
+first thing you need to do is um log in
+
+
+so I'm going to try to create something
+
+
+which is interesting
+
+
+even if it's text based so let's just
+
+
+zoom into our home screen now and then
+
+
+see what we can do here so for text Bas
+
+
+you have all the keys on your keyboard
+
+
+available some of them have symbols that
+
+
+you can use to create something
+
+
+interesting and you know still keep your
+
+
+users attention even if it's text Bas it
+
+
+doesn't mean it has to be completely BL
+
+
+and all so we there are things that we
+
+
+can do so text options are here you have
+
+
+bold italics underline then you know
+
+
+your text color some colors are here now
+
+
+in text based we don't rely on coloring
+
+
+per se but you can still add um you know
+
+
+text and some designs and some other
+
+
+similar stuff so let's begin with adding
+
+
+some text into our screen so before we
+
+
+begin that you right click there options
+
+
+such as paste past plane open comments
+
+
+draw a line create horizontal guide
+
+
+create vertical guide add presentation
+
+
+slide and then you remember there are
+
+
+shaps here there are containers here so
+
+
+you can see containers like swim line
+
+
+and this ones boxes all just to help you
+
+
+create stuff so we don't have a lot of
+
+
+options you can see when you have to
+
+
+draw you know something like this one so
+
+
+not a lot of you I support but you can
+
+
+still make the best out of it so let's
+
+
+begin now so text let's add here now you
+
+
+can see well that's not what I was
+
+
+expecting I guess I've been using word
+
+
+too much so something that as big as
+
+
+that one will do for me for now and then
+
+
+let's first thing we would need to do is
+
+
+always write so it's tough sped it has
+
+
+to always have at the top what the name
+
+
+of the application so let's just say big
+
+
+shop and um what else can I do here so
+
+
+if this is back shop and oh didn't want
+
+
+to do that and let's create something so
+
+
+you know you you guys will have
+
+
+something some other preference of how
+
+
+to create boxes and taxes taxs around
+
+
+then I
+
+
+you I can see Lucid chart is trying to
+
+
+help me more than I wanted to help me
+
+
+but that's
+
+
+okay and then we can do is let's say we
+
+
+want to put equal signs just to create a
+
+
+nice Banner around the whole thing and
+
+
+um no little fellow that's not what I'm
+
+
+trying to do
+
+
+and you know just create something like
+
+
+that to to create a
+
+
+banner and that should do so we'll copy
+
+
+the whole thing again copy and paste now
+
+
+again this is not how you need to design
+
+
+I'm not telling you that this is the way
+
+
+for you to design prototype I'm just
+
+
+giving you something to you know help
+
+
+you begin thinking and also help you
+
+
+understand my you know how you think how
+
+
+you need to think when you're do when
+
+
+you're developing a
+
+
+software software's prototype sorry guys
+
+
+I'm trying to copy the whole thing but
+
+
+it's just
+
+
+[Music]
+
+
+being clever there you go and we can do
+
+
+that here so just like if you look at
+
+
+this it look starts to look more
+
+
+presentable and then obviously we can
+
+
+add some more information or let's make
+
+
+this go a little bit inwards so that we
+
+
+don't have to keep so the good thing
+
+
+about Lu chart is also just like you can
+
+
+do in Word document you can group things
+
+
+together so once you have created this
+
+
+for one
+
+
+screen uh well as long as Lu lets me do
+
+
+it you should be able to just you know
+
+
+copy over group it and then just copy
+
+
+over for the rest of the stuff so let's
+
+
+just leave it there you can also put you
+
+
+know close the Banner with the pipelines
+
+
+so what I'm trying to say is these ones
+
+
+so you can use um something such
+
+
+as
+
+
+these little lines which are basically
+
+
+your all operators that you use in
+
+
+programming and um put them
+
+
+here just will start to make a lot more
+
+
+sense um
+
+
+look you have a closed
+
+
+banner and one
+
+
+there I think that's where it is yep so
+
+
+quite helpful in these kind of things
+
+
+and then let's just select all of these
+
+
+shes right click and we should see a
+
+
+group option here group them and now I
+
+
+should be able to select copy past and
+
+
+move them to the other screens let's
+
+
+make our other screen just as big as the
+
+
+one we have so this
+
+
+one
+
+
+is okay so I'm just looking at its size
+
+
+and making sure it's around about the
+
+
+same size you can just copy and paste
+
+
+the screens if you like but well if you
+
+
+don't want to that's also
+
+
+okay and I want to it you know almost
+
+
+the same
+
+
+place and just so you know strive for
+
+
+consistency that's where your design
+
+
+principles comes into play so always the
+
+
+screens needs to look
+
+
+similar um you know the top the bottom
+
+
+the surroundings of the screens needs to
+
+
+look similar only the data that you're
+
+
+trying to ask the user to input or the
+
+
+data your user is inputting could appear
+
+
+differently but everything around any of
+
+
+the screens should be same so let's
+
+
+bring our principles here close to us
+
+
+and
+
+
+um now it as I said you could just group
+
+
+the whole thing together and just copy
+
+
+paste them that's absolutely fine which
+
+
+I just realized while you know I'm
+
+
+trying to talk to you guys through the
+
+
+video so the next thing will be based on
+
+
+our requirements is that no matter you
+
+
+know where you know the first thing what
+
+
+you need to do with the software the
+
+
+first thing you will do is always enter
+
+
+your username and password so we can put
+
+
+some instruction message here just to
+
+
+ensure that user know what you know he
+
+
+or she needs to do so select the text
+
+
+and then I'm just going to align it to
+
+
+my poising so I'll put it in the
+
+
+leftmost side because you're doing Tex
+
+
+space it's going to be easier if your
+
+
+thing starts from left otherwise you'll
+
+
+always have to put tab spaces or you
+
+
+know new lines a lot to make it appear
+
+
+in the center so for you know refer a
+
+
+banner like this yeah sure make the
+
+
+effort for the menus it might as well
+
+
+all be on the left side because that's
+
+
+how human you know through Universal
+
+
+experience um that's how we have learned
+
+
+to look into information for you know
+
+
+most of the countries we read from left
+
+
+to right so cater to Universal usability
+
+
+that's basically what it is and we can
+
+
+put a message here again you can put
+
+
+aeric and remember if you're putting
+
+
+aeric why you're putting hysterics if
+
+
+you put exclamation sign so anything
+
+
+that you use to present information to
+
+
+highlight to grab the attention of your
+
+
+user Make sure you use it for same
+
+
+purposes throughout your replication if
+
+
+you start using um St here to present
+
+
+information or to grab attention and
+
+
+then later on you're using to grab to
+
+
+get the input from the user or to notify
+
+
+for an error it's confusing for human
+
+
+eye for us to understand so make you
+
+
+know if you you use them both make sure
+
+
+that you use them so each one of them
+
+
+are used for specific
+
+
+reasons okay so let's now I put one two
+
+
+three six six yep six stars and
+
+
+then you can say you need to log in so
+
+
+you can say you need to log in first or
+
+
+you can be more po right and say please
+
+
+enter oh excuse me please enter
+
+
+your um user
+
+
+credentials and um
+
+
+let's excuse me my house is not cold
+
+
+it's just I don't know what but I'm not
+
+
+going to edit the video because I'm not
+
+
+a Robert I'm a human and I can't it so
+
+
+that's the message please enter your
+
+
+user credentials now you need to ask the
+
+
+user what to enter so let's say uh now
+
+
+in the requirements I was quite open
+
+
+with how you log in so you can create a
+
+
+username and password for the user to
+
+
+log in you can use their email ID email
+
+
+address and use that with the password
+
+
+to log in so let's just add that to
+
+
+every new new stuff you hire
+
+
+um your owner will create you know maybe
+
+
+in the Excel or maybe you know you can
+
+
+imagine a file server somewhere that
+
+
+creates accounts for you and um we begin
+
+
+we'll begin
+
+
+with first thing which will be their
+
+
+username or password of course so let's
+
+
+start with username because again
+
+
+Universal user ability you need to make
+
+
+sure you ask the user the information in
+
+
+the same sequence that you now other
+
+
+applications ask so let's start with so
+
+
+you can use the dash wherever you want
+
+
+the user to begin input and have a
+
+
+statement you know regarding what you
+
+
+want the user to input so you can say
+
+
+enter
+
+
+your username so let's say you have a
+
+
+username again I don't want you to use
+
+
+the specific design it will be quite
+
+
+disappointing if you just don't you know
+
+
+use your own creativity and Imagination
+
+
+and just stick to what I'm trying to
+
+
+show you here but this is just Mainely
+
+
+to help you get started and that's it I
+
+
+don't want you to follow the same design
+
+
+as I am providing you can make your own
+
+
+design and then you can say enter your
+
+
+password now I am aware that if you're
+
+
+using something like blue ji uh the
+
+
+inputs actually go at the bottom here so
+
+
+first of all please don't use blue jar
+
+
+if you want to be a professional soft
+
+
+sofware developer um you need to stop
+
+
+using blue jay you have learned Java
+
+
+using blue jay and I think this is a
+
+
+good time when you start using
+
+
+commercial products to the better of
+
+
+your own future so
+
+
+um you then you can add text so put this
+
+
+which is you know the Blinky thing that
+
+
+we see here which adds the information
+
+
+so you can say add username and let's
+
+
+say the user has added a username so I'm
+
+
+just going to add my name and then this
+
+
+time let's say the user is entering the
+
+
+password and then you can go here and
+
+
+then you can say like star star
+
+
+star and this is where I'm entering my
+
+
+password this is if you're using blue J
+
+
+of course so um I know blue J has a line
+
+
+you can use a box for that which I
+
+
+realized light so we'll just use that
+
+
+and then change the line to be
+
+
+straight and no arrows now again a lot
+
+
+of us do achieve the same outcome but
+
+
+you know be
+
+
+smart and um something like that is what
+
+
+we have don't we so what I would do is
+
+
+if this is you know my main screen so
+
+
+let's just not say home screen because
+
+
+well it's it seems like a main screen
+
+
+not home screen so you enter your usern
+
+
+name you under your password and then I
+
+
+will change the color of this to Green
+
+
+so green means good of course so um
+
+
+change the color to green and then in
+
+
+the text um here is going to say user
+
+
+is
+
+
+authenticated so you know correct user
+
+
+and so and so and um let's move this
+
+
+more towards yep user is authenticated
+
+
+so green means good if let's say
+
+
+now that is not what happens what
+
+
+happens then and so I'm going to group
+
+
+these two lines together just because
+
+
+they're going to start bothering us very
+
+
+soon and let's move this here and I'm
+
+
+going to move I can see why I shouldn't
+
+
+have grouped these together
+
+
+but well I have made the mistake so too
+
+
+late so I'm trying to show you guys that
+
+
+you know one screen might have two
+
+
+different outcomes based on how what you
+
+
+input so then you can say user is
+
+
+not
+
+
+CED and uh that is my other route
+
+
+and um so if the user is not
+
+
+authenticated you need to have the story
+
+
+so I'm just going to copy this and
+
+
+paste and oops something happened that I
+
+
+didn't want to happen
+
+
+which is it overlaps over the other
+
+
+screen of ours and that and then again
+
+
+take the whole tank with here so I take
+
+
+the banner put it again at the Top This
+
+
+is why grouping the things together is a
+
+
+great idea if you know you are someone
+
+
+like me who has doing the tedious task
+
+
+you really like grouping things together
+
+
+and then let's um copy this
+
+
+and I'm going to yep and put it here so
+
+
+when we are doing this now this time the
+
+
+password is not correct so you entered
+
+
+some password tick dck tick dck dick and
+
+
+then you will have an error message so
+
+
+I'm going to use exclamation sign to
+
+
+represent this is an error message so
+
+
+user is not
+
+
+valid and always have a way
+
+
+to um you know help the user maybe relog
+
+
+in or try to relog in or maybe you know
+
+
+be able to go from here to a next
+
+
+positive step so we can say something
+
+
+like uh please
+
+
+contact the owner to reset your
+
+
+password your password so let's say you
+
+
+have forgot your password and you know
+
+
+then you know I have to go to the owner
+
+
+to reset my password or let's say you
+
+
+know one of the student asked if you
+
+
+know they can create this mechanism to
+
+
+reset the password by themselves that's
+
+
+also absolutely fine so you can say
+
+
+please contact the owner to reset your
+
+
+password or or
+
+
+try
+
+
+login again
+
+
+and that's it so let's not use well yeah
+
+
+but let's not use that so this helps me
+
+
+understand things better you can also
+
+
+say
+
+
+error and something like this again will
+
+
+help you understand the problem
+
+
+better so what have we achieved so far
+
+
+we have a main screen we have a screen
+
+
+from where if you you you know you're
+
+
+not a valid user for some reason you
+
+
+will be moved to this screen if you are
+
+
+a good you know a authenticated user not
+
+
+autic authenticated user then you
+
+
+obviously you will move to the second
+
+
+screen now I would like to call the
+
+
+second screen as my home screen because
+
+
+well it will be more so same based on
+
+
+you know irrespective of what kind of
+
+
+user you are so what I would want is the
+
+
+logic when you start developing your
+
+
+software you I want that the logic is so
+
+
+that you know um I don't need to tell
+
+
+the system what kind of user I am it
+
+
+should be the responsibility of the
+
+
+software to figure out what kind of user
+
+
+I am so if I'm owner show me the options
+
+
+that are relevant to the owner and then
+
+
+if I'm just a staff then show me the
+
+
+options that are relevant to the staff
+
+
+so this this you know this Revelation
+
+
+that you know what kind of user you are
+
+
+should be done by your system by you um
+
+
+when you're trying to access the
+
+
+software not a good understanding of you
+
+
+know using the software to its best so
+
+
+what's next the next would be um okay uh
+
+
+um I'm logged in and let's say I'm the
+
+
+owner so I could say
+
+
+welcome and then welcome all
+
+
+R and um that's it let's say that's it
+
+
+and let's move this to the
+
+
+center
+
+
+and
+
+
+and we can use a sign here and or we can
+
+
+use just the same one which is a dash so
+
+
+not in in the light of not complicating
+
+
+things for you guys let's just um use
+
+
+the same Dash and say please you don't
+
+
+even have to use it so if you don't want
+
+
+to use it that's also Fine Again design
+
+
+should be your own creativity not mine
+
+
+that you just copi it so please choose
+
+
+one of the options
+
+
+choose one of the
+
+
+options From
+
+
+Below CH from
+
+
+below and when I'll look below so it
+
+
+should be one so one could be you know
+
+
+I'm obviously not going to help you guys
+
+
+too much yeah so I'll just say Fe one
+
+
+and then you can say feature two
+
+
+feature
+
+
+three and you know obviously owner will
+
+
+have a lot of options so let's just stay
+
+
+with that for now and then give it a
+
+
+spies you know just to help with
+
+
+readability and then and then you can
+
+
+say
+
+
+enter
+
+
+enter your input or you can just say
+
+
+enter the
+
+
+options from one
+
+
+to
+
+
+three and that will tell me that okay
+
+
+this is what I need to enter if I need
+
+
+um if I need to input something so again
+
+
+let's just group this
+
+
+and then copy and paste and see how easy
+
+
+that my life is now and you can see the
+
+
+size is not accurate
+
+
+so let's make our box a little bit there
+
+
+you
+
+
+go
+
+
+and why I
+
+
+feel no they're fine anyways so then you
+
+
+can enter your option here so let's
+
+
+enter no not there sorry buddy no not
+
+
+again there so just a few side effects
+
+
+you see when you group
+
+
+things as you can see me struggling
+
+
+there you go so uh we entered an option
+
+
+so let's say I enter one so I entered
+
+
+one and you can say one here and then
+
+
+again let's group them no that's not
+
+
+what I wanted to do can you please stop
+
+
+being too
+
+
+smart that's not again what I wanted to
+
+
+do okay so we'll just select the one for
+
+
+one yes I T I like talking with my um
+
+
+softwares I know it's weird and let's
+
+
+drag
+
+
+this and let's just say valid input Ed
+
+
+so some student asked what kind of
+
+
+validations do you want us to add to the
+
+
+inputs so every time when user enter
+
+
+something make sure it's a given it's in
+
+
+within the given options that are
+
+
+available because you know you don't
+
+
+want to use it to enter four and then
+
+
+nothing happens because it's confusing
+
+
+so if something wrong is entered make
+
+
+sure the user is notified about the
+
+
+correct options again so valid
+
+
+input entered
+
+
+or you know if it's too technical we
+
+
+could just say option one selected
+
+
+option one selected as you will see you
+
+
+now while I'm talking I'm processing
+
+
+what is good and what is a bad way of
+
+
+doing
+
+
+things let's say not so good way of
+
+
+doing things and then let's copy this
+
+
+again and again I want you to show some
+
+
+examples of when user enters something
+
+
+in valid does not mean uh you need to
+
+
+show all the possible situations where
+
+
+user can enter something in valid but
+
+
+some options you know there are
+
+
+um that shows you shows the client which
+
+
+is your Mentor during the presentation
+
+
+that this is what you think will happen
+
+
+in the software and help your client to
+
+
+understand that this is what the flow of
+
+
+the uh application will be so um if you
+
+
+know imagine any negative value negative
+
+
+value basically means um an invalid
+
+
+value so user
+
+
+entered unacceptable so let's just keep
+
+
+it more generic because you know it
+
+
+could be anything
+
+
+unacceptable input in
+
+
+value
+
+
+and yep
+
+
+and then create a screen
+
+
+here so let's create a screen here um
+
+
+I'm going to try
+
+
+to yep
+
+
+copy let's just group them and then copy
+
+
+paste there you go see how easy the life
+
+
+is when you use the
+
+
+shortcuts well not
+
+
+always okay so now uh we need to show
+
+
+this information again so I'm just going
+
+
+to to copy this one
+
+
+remove that fell because that's not what
+
+
+we need and we don't need the Box either
+
+
+please sir go away okay he's not going
+
+
+to go away so we'll just do that
+
+
+and move it move
+
+
+it and I'm not happy with how it's
+
+
+positioned here against driver
+
+
+consistency and I'm trying to make sure
+
+
+that um so this
+
+
+one if you
+
+
+see has 88 cm of
+
+
+difference and this
+
+
+one also has the same and this
+
+
+one has not
+
+
+enough
+
+
+there you go so you can see how it
+
+
+aligns even on you know the right side
+
+
+and you can
+
+
+say please
+
+
+enter the
+
+
+option one two
+
+
+three and you can say
+
+
+error and we can say you know remember
+
+
+consistency again use the correct
+
+
+symbols so error inv
+
+
+valid unacceptable let's just say
+
+
+unacceptable input
+
+
+entered or even if input is too
+
+
+technical you can say value and then you
+
+
+can say please enter the option one 2
+
+
+three and you basically asking the user
+
+
+to try entering it again and you know
+
+
+just attention to detail and get some
+
+
+space make it readable and you know let
+
+
+the user try entering the input again so
+
+
+I'll copy this box again and put it here
+
+
+and let's just say this
+
+
+time the user came to his or her senses
+
+
+and did actually did something correct
+
+
+and enter the right input so
+
+
+we'll just do to this one and I'll
+
+
+explain to you guys now how you know
+
+
+I've made sure that I'm still using the
+
+
+usability principles correctly and you
+
+
+know if I can still find somewhere I can
+
+
+use we'll change that anyways so you
+
+
+know it needs to look same it needs to
+
+
+have same distance and so so strive for
+
+
+consistency so if you look at these four
+
+
+screens Banner is always there and it
+
+
+always says the same thing and and then
+
+
+it has um you know a message at the top
+
+
+which is you know something that grabs
+
+
+my attention so enter your user
+
+
+credentials or login credentials and
+
+
+either welcome or R and you can also add
+
+
+my you know my role here and you can say
+
+
+owner so let's say I'm the owner so you
+
+
+can say owner which well I'm not the
+
+
+owner Oliver is but
+
+
+um okay don't just copy
+
+
+paste
+
+
+and um then you can obviously now it
+
+
+looks weird so make sure you bring it
+
+
+towards the
+
+
+center and still not in the center you
+
+
+know you can see me
+
+
+trying so usually I do something like
+
+
+this when we make examples for you guys
+
+
+with e so it's a lot faster which is why
+
+
+having a good functional team is very
+
+
+important so I'll be doing you know this
+
+
+will I'll start from the beginning he'll
+
+
+start from the end and we'll meet in the
+
+
+Midway and then we'll check everything
+
+
+that both of us are have done in our own
+
+
+time and that's how you know you make
+
+
+sure whatever you deliver is consistent
+
+
+obviously you know everybody's
+
+
+human very easy to make mistakes okay so
+
+
+just was looking if it's correct now so
+
+
+I'm quite happy for now so let's begin
+
+
+try for consistency as I said banners
+
+
+okay information is always you know
+
+
+starts from the same distance that's
+
+
+good and you know um see stars are to
+
+
+grab the attention then Das is where you
+
+
+want the user to you know understand
+
+
+that you need to input something and
+
+
+then you know when there's there are
+
+
+options there are numbered it's a
+
+
+numbered list that you you can select
+
+
+from so stri for consistency is good
+
+
+cater to Universal usability so cater to
+
+
+Universal usability is basically using
+
+
+users experience of using other
+
+
+applications and you know mapping that
+
+
+experience into this application so as
+
+
+you know I said earlier we most for most
+
+
+of us we read information from left to
+
+
+right so begin the text you know begin
+
+
+the stuff reading the B whatever is
+
+
+required to read from the left side
+
+
+don't you know I've seen students
+
+
+sometimes they put U so some when you're
+
+
+working as a team I can understand how
+
+
+easy that is to make the mistake but
+
+
+that's when you don't review each
+
+
+other's work so some student will make
+
+
+the list in the center some student will
+
+
+make the list in the left side that's
+
+
+not consistent that's why you lose marks
+
+
+in the Prototype so please please make
+
+
+sure you review each other's work so you
+
+
+know that whole the whole prototype is
+
+
+consistent very important it's your team
+
+
+work it's not your individual work so
+
+
+very important that you show it as a
+
+
+teamwork if you're not showing it as a
+
+
+teamwork there's a problem it seems like
+
+
+you didn't review each other's work you
+
+
+are not really working as a team so you
+
+
+know always start your assignment
+
+
+together so you know you know what are
+
+
+the general rules to you know to work uh
+
+
+for the assignment how you're using the
+
+
+variables how you're using the symbols
+
+
+and so
+
+
+on then we have offer informative
+
+
+feedback so informative feedback is
+
+
+basically helping me understand what I
+
+
+need to do before even I make a mistake
+
+
+so things as a please so you're saying
+
+
+please enter your user credential if
+
+
+let's say it's not there and it says
+
+
+enter your username enter your password
+
+
+um maybe you know it's still okay but
+
+
+providing the information providing more
+
+
+information is okay you can make it more
+
+
+specific and you can try to
+
+
+access the
+
+
+system
+
+
+please enter your user credentials and
+
+
+you
+
+
+know we
+
+
+can well in this case we will have to
+
+
+remove these Stars just because of the
+
+
+size of the screen but that wouldn't be
+
+
+a problem for you guys but my point is
+
+
+provide as much help as much information
+
+
+you can let's make it pretty
+
+
+again okay so informative feedback again
+
+
+enter the option from one two three so
+
+
+sometimes I see students just saying
+
+
+enter the option now my option could be
+
+
+one or my option could be one dot or my
+
+
+option could be one dot feature one or
+
+
+my option could
+
+
+be feature one I don't know which one is
+
+
+acceptable so you see how many trial and
+
+
+errors the user would have to go to
+
+
+finally understand which is the right
+
+
+way to enter the input so always help
+
+
+the user
+
+
+understand uh what are the possible
+
+
+options for him heart to enter so enter
+
+
+the option
+
+
+from one 2 3 or one two three that is
+
+
+okay and um then we have yield dialogues
+
+
+too um a design dialogs to yield closer
+
+
+so design dialog to yield closer we
+
+
+don't have that much for now but usually
+
+
+it is something like um your username
+
+
+and password and then when your user is
+
+
+authenticated you can display a message
+
+
+here saying
+
+
+um you you can say uh login
+
+
+successful you
+
+
+can you will
+
+
+be
+
+
+directed to the home
+
+
+screen now so you know you need to make
+
+
+sure it's very it's very it's very
+
+
+tricky to show that in the text BAS
+
+
+application but you can stop you can put
+
+
+some weight so that it shows this and
+
+
+then after a second it goes to the next
+
+
+Gren completely doable if you guys know
+
+
+already how to do it but also not
+
+
+something very hard to um learn so I'm
+
+
+going to delete this for now but well
+
+
+let's just leave it
+
+
+here and so don't confuse this
+
+
+exclamation sign with the ones that
+
+
+we're using for the errors this is just
+
+
+part of grammar
+
+
+and then we say um prevent errors so
+
+
+prevent errors is where um so let's just
+
+
+go a little bit back again to design uh
+
+
+dialogues to yield closure so to yield
+
+
+closure is basically when you have done
+
+
+something tell me if it has been
+
+
+successful or not if I'm trying to log
+
+
+in take me to the home screen so I know
+
+
+I'm logged in or uh if I'm trying to
+
+
+create an order tell me the order has
+
+
+been created if I deleted the order tell
+
+
+me the order has been deleted so just
+
+
+you know going to the next screen where
+
+
+there are different options or maybe
+
+
+even same options doesn't always gives
+
+
+you the confirmation that your action
+
+
+that you were trying to do is successful
+
+
+so the best way is always to help your
+
+
+user understand that you know something
+
+
+has been created something has been
+
+
+deleted something has been saved after
+
+
+modification so not just with the crude
+
+
+operations which are you know create
+
+
+update delete and so on but but you know
+
+
+just in
+
+
+general you need to make sure that uh
+
+
+whenever you ask user to input something
+
+
+you ensure that they understand um what
+
+
+happened prevent errors so prevent
+
+
+errors is basically adding constraints
+
+
+and validations making sure user is not
+
+
+allowed to do something that they
+
+
+shouldn't so for example trying to
+
+
+access the you know the system without
+
+
+login so always make sure they it their
+
+
+valid user their password and username
+
+
+or email and password they match and
+
+
+when they match and that is when um you
+
+
+let the user enter next sorry let's just
+
+
+add that there and um if user is not
+
+
+authenticated always make sure there is
+
+
+no other way to access the system unless
+
+
+the user is able to log in but always
+
+
+make sure you show appropriate messages
+
+
+again yield information tell me what is
+
+
+wrong tell me what is correct all of
+
+
+this is part of yielding closure and
+
+
+then we have
+
+
+um prevent errors that we just talked so
+
+
+anytime user input anything remember
+
+
+that you either there set of things that
+
+
+user can or can't do not just with the
+
+
+login always make sure it's also
+
+
+throughout the system so you know and
+
+
+user entered the correct option user
+
+
+entering the right format of the input
+
+
+or you know the DAT is in the right kind
+
+
+of range or you know anything that you
+
+
+can think of always would have some kind
+
+
+of validation Basics one are such as um
+
+
+you know basic ones you could think of
+
+
+will be oops that's not what I was
+
+
+trying to
+
+
+do can it yeah good so basic one could
+
+
+be it shouldn't be not empty so anytime
+
+
+the input uh you know see what is a
+
+
+mandatory see what is is not mandatory
+
+
+so if something is not mandatory it can
+
+
+be empty mandatory stuff should never be
+
+
+empty and then um format is correct you
+
+
+can check the format so format for
+
+
+example name name can't have number so
+
+
+make sure you use the right format then
+
+
+you know with the dates dates need to be
+
+
+within the right kind of range so at
+
+
+least have these kind of validations if
+
+
+not anything
+
+
+else and then we have permit easy
+
+
+reversal of action so permit easy
+
+
+reversal of action not in these four
+
+
+screens but that's basically where you
+
+
+want to be able to go back or you know
+
+
+be able to delete something or if you
+
+
+have made mistake you're able to modify
+
+
+it so things such as you created your
+
+
+order and once You' have created your
+
+
+order you ask the T the staff to confirm
+
+
+the order and you you know your stuff
+
+
+will usually the person on the counter
+
+
+will just verbally confirm so let me
+
+
+just confirm the order so you are
+
+
+ordering a coffee and two chocolate
+
+
+muffins and you know whatever they're
+
+
+else is in the order so if you know you
+
+
+by mistake made wrong order you should
+
+
+be able to modify it so that's easy
+
+
+reversal of faction so if you know in
+
+
+the system when the staff is verbally
+
+
+confirming it system should let the user
+
+
+be able to modify the order and you know
+
+
+you can use the same understanding in
+
+
+the other parts of the system as well
+
+
+wherever there should be an easy
+
+
+reversal affection you made a mistake
+
+
+that's okay you should be able to update
+
+
+it change it but again you know it's
+
+
+limited to what your client is needing
+
+
+you to do so always make sure you do
+
+
+what your client is asking
+
+
+you and then support internal locus of
+
+
+control so when you have an appealing
+
+
+software where you have the control of
+
+
+how to go next how to go back that's
+
+
+when you have an internal locus of
+
+
+control for the user and that's very
+
+
+important to support you should have a
+
+
+control over the application as a user
+
+
+it shouldn't be like the application is
+
+
+trying to control you you should be the
+
+
+one selecting the inputs you should be
+
+
+the one entering the inputs and so on
+
+
+and um one something very good that you
+
+
+can add here is to enter the option from
+
+
+one to three or you
+
+
+can you
+
+
+can press escape button so press es key
+
+
+key to go to the
+
+
+previous menu so if in any you know
+
+
+throughout my whole software if at any
+
+
+time I press the Escape key I should be
+
+
+just you know everything that I was
+
+
+doing so far just you know ignore it go
+
+
+back and take me to the previous
+
+
+menu that again gives you a lot more
+
+
+control if you change your mind or you
+
+
+know you made a mistake or you know
+
+
+you're not interested to do something
+
+
+right now you should be able to go back
+
+
+um with reversal of action sometimes you
+
+
+know these two are intertwined so is a
+
+
+reversal of action that's good and then
+
+
+internal lus of control where you want
+
+
+to just go back you are losing
+
+
+information that you have ented so far
+
+
+so you don't need to do this for the
+
+
+software but something that you should
+
+
+keep in mind for the future is that you
+
+
+know when you ask user to go back always
+
+
+ask them things such as you can do that
+
+
+even now that are you sure you want to
+
+
+go back and then let the user say yes or
+
+
+no and then notify the user that if you
+
+
+go back you will lose all the
+
+
+information that you you know all the
+
+
+progress that you have made so far and
+
+
+let the user say yes that's okay but uh
+
+
+if you know you have a better you know
+
+
+if you want to do Advance into creating
+
+
+a better software in the future then you
+
+
+can also make sure that you store the
+
+
+status of the users's progress so that
+
+
+whenever user comes back you'll start
+
+
+from the point he left not from you know
+
+
+square one
+
+
+again and then we have reduce short-term
+
+
+memory load so reduce shortterm memory
+
+
+is as simple as not asking the user too
+
+
+much information to enter so by that
+
+
+what I mean is that uh you don't want
+
+
+your user to uh remember what they did
+
+
+three screens ago so if you want the
+
+
+user to enter something what they did
+
+
+three screens ago maybe just help them
+
+
+more by just you know just doing it for
+
+
+them wherever possible so if you know
+
+
+three screens ago I told you so very
+
+
+long processes for example when you for
+
+
+example when you apply for your
+
+
+permanent residence or for your
+
+
+citizenship they a lot of time they ask
+
+
+trivial information which might be
+
+
+important for them but as a user you
+
+
+might find it's very tedious to always
+
+
+remember this information which they
+
+
+could have gotten from other you know
+
+
+ways but my point is is that I'm not I'm
+
+
+not judging there I'm not judging at all
+
+
+but my point is that there are better
+
+
+ways of doing things so we possible try
+
+
+to help the user not to load their own
+
+
+memory too much but actually rely on the
+
+
+application more so if for example you
+
+
+did something where I told you oh well
+
+
+your order order number is this one and
+
+
+then later on for some reason you have
+
+
+to enter the order maybe you know just
+
+
+tell the user that this is what your
+
+
+order do you are you sure you want to
+
+
+still use the same order and I'm going
+
+
+here with hypo hypothesis so would
+
+
+really depend on what feature you're
+
+
+working on but this is basically it for
+
+
+the video uh I
+
+
+wasn't I wasn't thinking to make it too
+
+
+long but I guess you guys can fast it
+
+
+fasten it or skip ahead if you need to
+
+
+but that's it so if you still need any
+
+
+help with how to develop or design
+
+
+especially design for now a text based
+
+
+application please please make sure that
+
+
+you ask me or you can ask your Mentor
+
+
+but this is it I'll see you guys in
+
+
+another video bye

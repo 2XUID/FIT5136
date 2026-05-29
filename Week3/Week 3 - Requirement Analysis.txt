@@ -1,0 +1,6637 @@
+00:05 Okay. Hi, good afternoon everyone.
+00:07 
+
+00:07 Welcome everyone to FIT 5136 software
+00:10 
+
+00:10 engineering and today we're going to
+00:12 
+
+00:12 talk about uh this is week three. We're
+00:14 
+
+00:14 going to talk about requirement
+00:15 
+
+00:15 analysis. Right. Okay. So here is the uh
+00:18 
+
+00:18 the outline of the lecture. Today we're
+00:20 
+
+00:20 going to talk about user stories, invest
+00:23 
+
+00:23 principles,
+00:24 
+
+00:24 story point estimation, acceptance
+00:27 
+
+00:27 criteria, definitions of done and some
+00:29 
+
+00:29 usability design principles. Okay, so
+00:32 
+
+00:32 basically why do we need to talk about
+00:34 
+
+00:34 this right in real world? I I mean last
+00:37 
+
+00:37 week we talked about the requirement and
+00:40 
+
+00:40 basically it is the the feature or or
+00:44 
+
+00:44 something or the behavior of the
+00:46 
+
+00:46 software system that uh the client
+00:48 
+
+00:48 really wants. Okay. And however
+00:52 
+
+00:52 when we have that kind of feature
+00:54 
+
+00:54 sometime we don't know what is the value
+00:56 
+
+00:56 what is the motivation behind let's say
+00:58 
+
+00:58 I I want a shopping cart but you know
+01:01 
+
+01:01 but uh from uh Agi perspective right we
+01:05 
+
+01:05 or the developers perspective when we
+01:07 
+
+01:07 develop any feature we should know what
+01:10 
+
+01:10 exactly is the value that that feature
+01:13 
+
+01:13 actually contribute to the software
+01:14 
+
+01:14 system or or the company okay and that's
+01:17 
+
+01:17 why we will talk about the user story
+01:19 
+
+01:19 from different personas that kind of
+01:21 
+
+01:21 thing and how should we write uh an
+01:24 
+
+01:24 effective uh user story that kind of
+01:26 
+
+01:26 thing as well. Okay. Yeah. All right.
+01:29 
+
+01:29 Let's get started.
+01:31 
+
+01:31 So just uh just a recap as well. Right
+01:34 
+
+01:34 now we are still at the beginning phase
+01:36 
+
+01:36 of the uh AI scrum. Okay. And uh which
+01:40 
+
+01:40 is really about the requirement
+01:42 
+
+01:42 engineering at the moment. As a product
+01:44 
+
+01:44 owner, we already uh uh or I mean either
+01:49 
+
+01:49 the product owner or the business
+01:50 
+
+01:50 analyst, we talk to the client. This is
+01:53 
+
+01:53 uh what they want and then uh as a
+01:56 
+
+01:56 product owner, we need to break down the
+01:58 
+
+01:58 tasks uh come up with the the small work
+02:00 
+
+02:00 items. So uh and put them into the
+02:03 
+
+02:03 product backlog so that we know what are
+02:05 
+
+02:05 the things that we need to do first or
+02:07 
+
+02:07 we do last that kind of thing. All
+02:09 
+
+02:09 right. Okay.
+02:12 
+
+02:12 Okay. So just uh recap a little bit last
+02:15 
+
+02:15 uh last week we talked about the
+02:17 
+
+02:17 requirement and then uh basically the
+02:20 
+
+02:20 requirements are what actually determine
+02:22 
+
+02:22 whether your software is actually
+02:24 
+
+02:24 complete or correct or not. Right? Let's
+02:26 
+
+02:26 say we develop one uh one piece of the
+02:28 
+
+02:28 software and then the question from the
+02:32 
+
+02:32 client perspective is that okay have you
+02:34 
+
+02:34 actually uh developed everything based
+02:37 
+
+02:37 on the the based on the requirement that
+02:39 
+
+02:39 we already uh gave to you or not or is
+02:42 
+
+02:42 everything that you develop is actually
+02:44 
+
+02:44 correct right think about and a
+02:46 
+
+02:46 calculator application you have like
+02:48 
+
+02:48 addition button oneplus one okay but how
+02:52 
+
+02:52 can you actually test whether that
+02:54 
+
+02:54 addition button is actually performed or
+02:57 
+
+02:57 behave correctly. Okay, that that's uh
+02:60 
+
+02:60 that kind of thing. Okay, or whether you
+03:02 
+
+03:02 implement the the addition function
+03:05 
+
+03:05 correctly or not. Okay, how do we know?
+03:07 
+
+03:07 So the requirements this will describe
+03:10 
+
+03:10 all everything here. Okay,
+03:12 
+
+03:12 and normally um the requirements are
+03:16 
+
+03:16 determined by the product owner but
+03:18 
+
+03:18 other stakeholders might have some uh
+03:20 
+
+03:20 input as well. Okay, for example, the
+03:22 
+
+03:22 tax office determines whether your GST
+03:25 
+
+03:25 or payroll tax uh computations are
+03:27 
+
+03:27 correct or not and not just only the
+03:29 
+
+03:29 client or the end users or things like
+03:32 
+
+03:32 that. Okay? Or not just the developers
+03:34 
+
+03:34 and remember that the uh the team advise
+03:38 
+
+03:38 the the product owner. So basically in
+03:41 
+
+03:41 the AI ceremony or the AI setting, okay,
+03:44 
+
+03:44 I'm going to talk about that later next
+03:46 
+
+03:46 week about the AI project management.
+03:49 
+
+03:49 um we we need to discuss and refine the
+03:52 
+
+03:52 backlog refine the requirement together.
+03:54 
+
+03:54 All right. So the the requirement or the
+03:56 
+
+03:56 product backlog uh should not be just
+03:59 
+
+03:59 only the product owner responsibility
+04:01 
+
+04:01 but should be the whole team the whole
+04:03 
+
+04:03 team responsibility. All right. So the
+04:05 
+
+04:05 team can come up with some of the
+04:07 
+
+04:07 requirement as well as I already
+04:08 
+
+04:08 mentioned. Okay.
+04:11 
+
+04:11 because the requirements are actually
+04:13 
+
+04:13 tell you what behavior is considered
+04:15 
+
+04:15 correct and they are hugely important to
+04:17 
+
+04:17 the testing. As I tell you one plus uh
+04:20 
+
+04:20 we want to implement the addition
+04:22 
+
+04:22 function. What kind of test cases that
+04:24 
+
+04:24 we should uh you know develop to test
+04:26 
+
+04:26 whether the addition function is
+04:28 
+
+04:28 actually implemented correctly or not.
+04:30 
+
+04:30 Maybe 1 + 1 0 + 0 = 0 -1 + -1= -2 maybe.
+04:37 
+
+04:37 Right? And that's why when we want to
+04:40 
+
+04:40 know whether it is correct or not that's
+04:42 
+
+04:42 why um every requirement every piece of
+04:44 
+
+04:44 the requirement not just should be it is
+04:47 
+
+04:47 actually must be tested right okay and
+04:50 
+
+04:50 each test should be able to be traced
+04:52 
+
+04:52 back to the corresponding requirement as
+04:54 
+
+04:54 well I think I'm sure there must be one
+04:56 
+
+04:56 slide talking about the requirement
+04:58 
+
+04:58 tracibility metrics okay I'll talk about
+05:00 
+
+05:00 that later
+05:02 
+
+05:02 all right okay um requirements in the
+05:06 
+
+05:06 traditional process model. Okay. Um so
+05:10 
+
+05:10 basically in the past uh it is really
+05:12 
+
+05:12 the text based uh requirement and all of
+05:16 
+
+05:16 the requirement must be uh written down.
+05:19 
+
+05:19 The description must be very detailed to
+05:22 
+
+05:22 the super specific detail that kind of
+05:25 
+
+05:25 thing. Okay. And typically it should be
+05:27 
+
+05:27 completed before the software design
+05:30 
+
+05:30 phase begin. Think about the waterfall.
+05:32 
+
+05:32 All right. That that's the the the
+05:35 
+
+05:35 traditional process. Okay. Um, and this
+05:39 
+
+05:39 is uh what happened in the past. As I
+05:41 
+
+05:41 told you, we have the program
+05:44 
+
+05:44 requirement document or software
+05:46 
+
+05:46 requirement document. Okay. Or software
+05:50 
+
+05:50 uh uh SP uh what is that? Uh uh yeah
+05:53 
+
+05:53 software requirement uh document. Okay.
+05:54 
+
+05:54 Is the same. All right. Okay. And
+05:58 
+
+05:58 basically this is really the medium or
+06:01 
+
+06:01 the something in the middle for uh as a
+06:05 
+
+06:05 communication medium between the
+06:07 
+
+06:07 business analyst and the software
+06:09 
+
+06:09 engineers. All right. Let's say you have
+06:11 
+
+06:11 a we have a software house and
+06:16 
+
+06:16 uh business analyst
+06:20 
+
+06:20 already elicit the requirement from the
+06:22 
+
+06:22 client and then they need to write it
+06:24 
+
+06:24 down. Okay, these are the things that
+06:26 
+
+06:26 hey some engineering team they need to
+06:28 
+
+06:28 do. All right, let's develop this kind
+06:29 
+
+06:29 of features. Okay. So that's some
+06:32 
+
+06:32 requirement specification or the PR they
+06:34 
+
+06:34 are the same. Right?
+06:37 
+
+06:37 But nowadays no it's not really the
+06:39 
+
+06:39 case. Okay. Because sometime uh the
+06:44 
+
+06:44 requirement
+06:45 
+
+06:45 uh like for example business analyst
+06:47 
+
+06:47 elicit the requirement and they have no
+06:49 
+
+06:49 idea how to test it whether it is
+06:51 
+
+06:51 feasible to implement or not. Right?
+06:53 
+
+06:53 That's why sometime the product owners
+06:55 
+
+06:55 or business analyst they need to consult
+06:57 
+
+06:57 with the software engineers. Is that
+06:59 
+
+06:59 feasible that we going to develop this
+07:00 
+
+07:00 way? Uh should we just uh use the
+07:03 
+
+07:03 existing library or should we just you
+07:05 
+
+07:05 know implement things from scratch that
+07:06 
+
+07:06 kind of thing. So feasibility is part of
+07:09 
+
+07:09 the uh project management as well.
+07:11 
+
+07:11 Right. Okay. So that's why right now if
+07:14 
+
+07:14 we move towards the agi everyone should
+07:16 
+
+07:16 sit together refine the backlog and uh
+07:20 
+
+07:20 discuss okay that kind of thing whether
+07:23 
+
+07:23 uh what what would be the right uh the
+07:25 
+
+07:25 requirement that kind of thing. Okay.
+07:28 
+
+07:28 All right, that's why we're going to
+07:30 
+
+07:30 talk about for the whole uh present uh
+07:32 
+
+07:32 the whole lecture we're going to talk
+07:34 
+
+07:34 about the hi approach uh to the
+07:36 
+
+07:36 requirements and the idea you know uh is
+07:42 
+
+07:42 that
+07:44 
+
+07:44 in real world okay completed requirement
+07:47 
+
+07:47 never exist we
+07:50 
+
+07:50 sometime we don't know what is unknown
+07:52 
+
+07:52 okay so we really don't know whether it
+07:55 
+
+07:55 is completed or not right And that's why
+07:59 
+
+07:59 uh we should adopt the AI approach when
+08:03 
+
+08:03 the requirement is unclear yet. Okay. So
+08:07 
+
+08:07 over time right uh instead you know get
+08:10 
+
+08:10 the client or the product owner involved
+08:12 
+
+08:12 in the development get something up and
+08:14 
+
+08:14 running as quickly as possible. So
+08:17 
+
+08:17 instead of you know get the complete set
+08:20 
+
+08:20 of the requirement why don't we adopt
+08:22 
+
+08:22 the AI approach and do some rapid
+08:24 
+
+08:24 prototyping and check with the client
+08:27 
+
+08:27 right whether it is actually correct or
+08:29 
+
+08:29 not okay for example here right as I
+08:33 
+
+08:33 look at the sub bullet here let's get
+08:35 
+
+08:35 something up and running as quickly as
+08:37 
+
+08:37 possible and get the pro product owner
+08:40 
+
+08:40 to and this uh to uh get the product
+08:42 
+
+08:42 owner to discuss with the clients right
+08:44 
+
+08:44 and see Okay. Is there anything else
+08:47 
+
+08:47 that you want to add? Okay. Uh do you
+08:49 
+
+08:49 want this kind of thing? Do you want
+08:50 
+
+08:50 this color scheme or not? That kind of
+08:52 
+
+08:52 thing. All right. And then we deliver
+08:56 
+
+08:56 the
+08:57 
+
+08:57 uh how can I say the working product.
+08:60 
+
+08:60 Okay. That's the AI uh manifesto, right?
+09:03 
+
+09:03 We want to deliver the working software
+09:06 
+
+09:06 as uh I mean for each of the iteration
+09:09 
+
+09:09 as quick as possible. Okay, that's the
+09:11 
+
+09:11 value that we deliver to the clients,
+09:14 
+
+09:14 right? And then we call this kind of
+09:16 
+
+09:16 iterations or the sprint. Okay. And then
+09:18 
+
+09:18 we just repeat it until we finish the
+09:21 
+
+09:21 the or complete the the end of the
+09:23 
+
+09:23 project. All right.
+09:25 
+
+09:25 Okay. So sometimes uh but one thing I
+09:29 
+
+09:29 really want to emphasize here is that
+09:33 
+
+09:33 um when we use AI
+09:36 
+
+09:36 the requirements do not need to be
+09:38 
+
+09:38 completed but it doesn't mean that it
+09:42 
+
+09:42 can be blank. Okay, there's a tradeoff
+09:45 
+
+09:45 or some paradox um or misunderstanding
+09:48 
+
+09:48 between uh blank requirement or complete
+09:51 
+
+09:51 set of the requirement. My point we want
+09:54 
+
+09:54 something just enough information for
+09:56 
+
+09:56 developers to imple implement something.
+09:59 
+
+09:59 We need something in the middle just
+10:01 
+
+10:01 enough information. Okay, we don't need
+10:03 
+
+10:03 like a super specific detail that okay
+10:06 
+
+10:06 with the addition function it should
+10:08 
+
+10:08 perform this kind of mathematics
+10:10 
+
+10:10 operation. It should limit and like set
+10:13 
+
+10:13 the battery the value for the integer
+10:16 
+
+10:16 blah blah blah like that's way too
+10:18 
+
+10:18 detailed. Okay. Developers or software
+10:21 
+
+10:21 engineers can think about that think uh
+10:23 
+
+10:23 come up with that kind of uh details by
+10:25 
+
+10:25 themsel and check with the clients. All
+10:28 
+
+10:28 right. Okay. So that that's the thing
+10:31 
+
+10:31 and remember
+10:34 
+
+10:34 the uh the first uh first week the week
+10:36 
+
+10:36 one lecture we talk about uh AI
+10:40 
+
+10:40 manifesto where we prioritize uh client
+10:43 
+
+10:43 collaboration over the exhaustive
+10:45 
+
+10:45 documentation. All right, this is really
+10:47 
+
+10:47 the AI manifesto and we should uh uh
+10:52 
+
+10:52 remember that. Okay, there's a customer
+10:54 
+
+10:54 representative on site with the
+10:55 
+
+10:55 developers as well. For example,
+10:58 
+
+10:58 sometimes uh we we during the uh one of
+11:02 
+
+11:02 the meeting with the client, right? I I
+11:06 
+
+11:06 think that that's the most important
+11:07 
+
+11:07 part that we should have the customer
+11:10 
+
+11:10 representative.
+11:12 
+
+11:12 Okay, let me rephrase again. Let's say
+11:14 
+
+11:14 we have a software house uh sorry we
+11:17 
+
+11:17 have a software house we work at a
+11:19 
+
+11:19 software house as a software engineers
+11:20 
+
+11:20 we develop a piece of the software for
+11:22 
+
+11:22 the client okay for the client but the
+11:25 
+
+11:25 client doesn't mean that they are the
+11:26 
+
+11:26 end users my point if we want to develop
+11:30 
+
+11:30 co application for some of the meeting
+11:32 
+
+11:32 okay I mean the software house develop a
+11:35 
+
+11:35 software for co we may want an examples
+11:39 
+
+11:39 of the co customer okay to be part of
+11:42 
+
+11:42 the user
+11:44 
+
+11:44 uh acceptant testing as well or part of
+11:46 
+
+11:46 the uh trial phase that kind of thing to
+11:50 
+
+11:50 see whether they have uh they they use
+11:53 
+
+11:53 that kind of application they they have
+11:54 
+
+11:54 a great user experience or not. Okay.
+11:57 
+
+11:57 This is an example. All right.
+12:01 
+
+12:01 And the product owner has no need to
+12:04 
+
+12:04 write everything down in great detail.
+12:07 
+
+12:07 It doesn't need to be detailed but it
+12:10 
+
+12:10 should have enough information
+12:13 
+
+12:13 so that engineers can implement it. Okay
+12:18 
+
+12:18 about the conversation with the product
+12:19 
+
+12:19 owner. Yes, that's right. Okay. So
+12:22 
+
+12:22 basically every first everyone is busy.
+12:25 
+
+12:25 Second when we have a backlog or the the
+12:28 
+
+12:28 the AI uh board right it is a kind of
+12:32 
+
+12:32 like reminder as that okay this is what
+12:36 
+
+12:36 we are doing this is the focus for this
+12:38 
+
+12:38 week have you developed uh deliver this
+12:40 
+
+12:40 ABCD that kind of thing all right okay
+12:44 
+
+12:44 so but uh there are many ways uh to
+12:47 
+
+12:47 write a requirement uh and um one of the
+12:54 
+
+12:54 uh how can I say it I don't want to call
+12:57 
+
+12:57 it is a a template or a unified way but
+13:01 
+
+13:01 one uh classic uh one best example to
+13:06 
+
+13:06 write a requirement is to use a user
+13:09 
+
+13:09 story okay might be a better narrative
+13:12 
+
+13:12 here okay a user story is chart
+13:15 
+
+13:15 descriptions of something that you user
+13:19 
+
+13:19 really want to do with the system all
+13:21 
+
+13:21 right so first it describe Okay. Okay.
+13:24 
+
+13:24 From which persona from someone
+13:27 
+
+13:27 perspective what do they want? Okay. So
+13:30 
+
+13:30 that what what would be the values to
+13:33 
+
+13:33 the to that person. Okay. So that's why
+13:37 
+
+13:37 uh in the hi process we tend to write
+13:40 
+
+13:40 the requirement uh using the user story
+13:42 
+
+13:42 rather than the comprehensive
+13:44 
+
+13:44 documentation. Okay. And basically this
+13:47 
+
+13:47 user story actually came out of the
+13:49 
+
+13:49 Kenbeck um early work on the extreme
+13:52 
+
+13:52 programming as well.
+13:54 
+
+13:54 All right. So um user story all right
+13:58 
+
+13:58 just one it is just one types of the
+14:00 
+
+14:00 requirement. Okay. But in real world um
+14:04 
+
+14:04 when you develop a piece of the software
+14:08 
+
+14:08 uh there are different granularity
+14:12 
+
+14:12 levels of the details okay that you need
+14:14 
+
+14:14 to document everything. For example,
+14:17 
+
+14:17 you should write this is the theme.
+14:19 
+
+14:19 Okay, the theme let's say uh theme is
+14:22 
+
+14:22 about uh selling products. Okay, you
+14:25 
+
+14:25 want to sell the products and there are
+14:27 
+
+14:27 lots of features inside the course
+14:29 
+
+14:29 application that you really want to
+14:31 
+
+14:31 implement it. Okay, for example, one of
+14:33 
+
+14:33 the feature uh online shopping cart,
+14:35 
+
+14:35 another feature discount campaign. Make
+14:38 
+
+14:38 sense? one of the user story here. An
+14:41 
+
+14:41 example could be as uh as a full-time
+14:46 
+
+14:46 worker in the late night shift, I really
+14:49 
+
+14:49 want a feature of click and collect so
+14:52 
+
+14:52 that I can purchase the uh products
+14:54 
+
+14:54 online uh via the mobile apps and I
+14:57 
+
+14:57 don't need to go to the store so that I
+14:59 
+
+14:59 can pick up when I uh come back home.
+15:01 
+
+15:01 Okay, make sense? Okay, this is an
+15:03 
+
+15:03 examples of the user story from the
+15:06 
+
+15:06 persona. which persona, what is the
+15:08 
+
+15:08 feature that they want, what is the
+15:10 
+
+15:10 value that this feature brings. Okay,
+15:14 
+
+15:14 so user story is kind of like the detail
+15:17 
+
+15:17 already. But when we say yeah, I want uh
+15:21 
+
+15:21 what is that the um sorry my brain is
+15:24 
+
+15:24 not working. When we want the click and
+15:27 
+
+15:27 click feature, there are other details
+15:30 
+
+15:30 that we need to write it down as well.
+15:32 
+
+15:32 For example, what would be the business
+15:33 
+
+15:33 rules? uh how should we test whether
+15:36 
+
+15:36 this uh feature is actually implemented
+15:39 
+
+15:39 correctly or not? The business rule for
+15:41 
+
+15:41 example, right? Okay. The click and
+15:44 
+
+15:44 collect delivery uh no sorry click and
+15:46 
+
+15:46 collect it doesn't mean that the
+15:49 
+
+15:49 customer can click and collect at any
+15:51 
+
+15:51 time right everyone is busy. If uh a
+15:54 
+
+15:54 customer purchase make a purchase and
+15:56 
+
+15:56 then does it mean that the product is
+15:59 
+
+15:59 ready to collect? No. There are some
+16:01 
+
+16:01 business rules that okay there's a time
+16:03 
+
+16:03 shift gap. We need to think about
+16:04 
+
+16:04 whether we have enough stuff uh to uh
+16:08 
+
+16:08 you know uh put things in the car and
+16:10 
+
+16:10 then do the shake out for you that kind
+16:11 
+
+16:11 of thing or not. So that's why we need
+16:13 
+
+16:13 the time uh shift or gap something okay
+16:16 
+
+16:16 that actually follow the business rule.
+16:18 
+
+16:18 Make sense? Based on the availability of
+16:20 
+
+16:20 the staff at co blah blah blah or which
+16:23 
+
+16:23 branch that is uh available as well okay
+16:27 
+
+16:27 or time limit for the pickup. Okay, this
+16:29 
+
+16:29 is an examples of the business rule.
+16:31 
+
+16:31 Yeah, and there are some UI prototype uh
+16:34 
+
+16:34 activity diagrams you need to define or
+16:36 
+
+16:36 come up with this diagram, right? Think
+16:39 
+
+16:39 about the sequence diagram or
+16:41 
+
+16:41 interaction diagram where okay, what
+16:44 
+
+16:44 would be the first step? Okay, if I want
+16:46 
+
+16:46 to click and collect, okay, purchase the
+16:49 
+
+16:49 order, next step what next step, next
+16:51 
+
+16:51 step, what is that? Okay, you need to
+16:53 
+
+16:53 think about the activity what is
+16:55 
+
+16:55 happening along the way that is actually
+16:58 
+
+16:58 uh aligned for this user story or for
+17:02 
+
+17:02 this feature. Okay, make sense? There
+17:04 
+
+17:04 are lots of details in there. So when we
+17:06 
+
+17:06 say agi we don't need a comprehensive
+17:09 
+
+17:09 documentation yes but we need enough
+17:12 
+
+17:12 information for someone to implement it.
+17:14 
+
+17:14 Okay, and if it's not enough then that
+17:17 
+
+17:17 is a very bad requirement, bad
+17:19 
+
+17:19 description. Okay. So, how do we know
+17:22 
+
+17:22 whether the
+17:26 
+
+17:26 uh how do we know whether the user story
+17:28 
+
+17:28 is actually good or of high quality or
+17:31 
+
+17:31 not? Right? That's why someone okay uh
+17:34 
+
+17:34 come up with the uh the principles
+17:36 
+
+17:36 called invest uh invest principle. These
+17:39 
+
+17:39 are some of the attribute of the user
+17:42 
+
+17:42 story. Okay. A good user story. For
+17:44 
+
+17:44 example, one it should be understandable
+17:47 
+
+17:47 by anyone. It should be independent to
+17:50 
+
+17:50 each other. Okay.
+17:53 
+
+17:53 Uh it should be negotiable. It should be
+17:55 
+
+17:55 valuable. So that when we write the user
+17:58 
+
+17:58 source user sorry we know what is the
+17:60 
+
+18:00 that the value that brings to the
+18:02 
+
+18:02 product. Okay. It should be estimable.
+18:05 
+
+18:05 Let's say uh I want a shopping cart.
+18:08 
+
+18:08 First uh it's not detailed enough.
+18:10 
+
+18:10 Second is not testable. Third is not
+18:13 
+
+18:13 small enough. Finally it's not estimable
+18:16 
+
+18:16 as well. I want a shopping cart but how
+18:19 
+
+18:19 does the shopping cart look like it's
+18:21 
+
+18:21 really unclear make sense? So that's why
+18:23 
+
+18:23 when you come up with a user story it
+18:26 
+
+18:26 should be you know with this
+18:30 
+
+18:30 principles.
+18:33 
+
+18:33 Ah there we go. But what exactly is a
+18:36 
+
+18:36 user story? Repeat again. It is a short
+18:39 
+
+18:39 descriptions of something that a user
+18:41 
+
+18:41 want to the system. Okay. Okay. Maybe
+18:44 
+
+18:44 this this slide is repetitive. Maybe
+18:46 
+
+18:46 let's move on. Okay. So basically it is
+18:49 
+
+18:49 a use uh it is an informal general
+18:52 
+
+18:52 expressions of a software feature
+18:54 
+
+18:54 written from the perspective of the end
+18:57 
+
+18:57 user. All right. Not the developer
+18:60 
+
+18:60 perspective. Okay.
+19:02 
+
+19:02 Let's say if uh this is the what the uh
+19:07 
+
+19:07 rental uh property application I would
+19:11 
+
+19:11 consider an epic right. No sorry the the
+19:14 
+
+19:14 theme. Okay. the theme as
+19:17 
+
+19:17 manage vacancy. Okay, this is a high
+19:19 
+
+19:19 level fe it's about manage vacancy. And
+19:23 
+
+19:23 then the next question, what would be
+19:25 
+
+19:25 the feature that uh allow
+19:28 
+
+19:28 uh uh rental uh real estate agent to
+19:32 
+
+19:32 manage the vacancy that kind of thing?
+19:34 
+
+19:34 Okay. First uh real estate agent can
+19:37 
+
+19:37 post the vacancy, they can amen the
+19:39 
+
+19:39 vacancy, they can cancel the vacancy or
+19:41 
+
+19:41 they can create the the the whatsoever
+19:44 
+
+19:44 as well. Okay. And then you write down
+19:47 
+
+19:47 the user story that is actually align
+19:49 
+
+19:49 with the uh the the feature. Okay. For
+19:53 
+
+19:53 example, let's say if you look at the
+19:55 
+
+19:55 post uh what can see here, right? Like
+19:57 
+
+19:57 first why do we need the No. Okay. This
+20:01 
+
+20:01 is not really about the real estate.
+20:02 
+
+20:02 This is about the job uh job uh what is
+20:05 
+
+20:05 that job posting. Okay. So one of the
+20:09 
+
+20:09 user sorry as an employer I want to
+20:12 
+
+20:12 submit a job right. Okay. As an employer
+20:16 
+
+20:16 I want to register. What is that? Why it
+20:18 
+
+20:18 is incompleted? Okay let's look at the
+20:21 
+
+20:21 one that is complete. Let's say a main
+20:24 
+
+20:24 as an employer I want to edit a vacancy.
+20:27 
+
+20:27 Okay, this is an example. But I would
+20:30 
+
+20:30 say that this user story is not high
+20:34 
+
+20:34 quality yet. Okay, because it doesn't
+20:36 
+
+20:36 describe what is the value. Okay, so
+20:40 
+
+20:40 that means the example that I given uh
+20:43 
+
+20:43 previously is much better.
+20:47 
+
+20:47 Okay.
+20:49 
+
+20:49 Okay. So I think this is uh and this is
+20:52 
+
+20:52 the way how you write the user story.
+20:54 
+
+20:54 You should follow this kind of structure
+20:56 
+
+20:56 as a user I want what is the goal so
+20:60 
+
+20:60 that what is the benefit okay
+21:03 
+
+21:03 this is the template a classic template
+21:05 
+
+21:05 just in case you don't know okay let's
+21:07 
+
+21:07 take a look at some of this example as a
+21:09 
+
+21:09 wiki user I want to upload a file to the
+21:12 
+
+21:12 wiki so that I can share it with my
+21:14 
+
+21:14 colleagues let's say you develop a
+21:16 
+
+21:16 Wikipedia
+21:17 
+
+21:17 as a customer I would like to system I I
+21:20 
+
+21:20 would like the system to not corrupt the
+21:21 
+
+21:21 database okay I don't know why we need
+21:24 
+
+21:24 this user story. Yeah. But I mean for
+21:27 
+
+21:27 some scenarios maybe okay as a survey
+21:30 
+
+21:30 participant I want an indications of
+21:32 
+
+21:32 progress so that I know how much I have
+21:34 
+
+21:34 left to complete. This is an an examples
+21:36 
+
+21:36 of the Google form right you use the
+21:40 
+
+21:40 Google form you are one of the
+21:41 
+
+21:41 participant you answer the questions
+21:44 
+
+21:44 like hundreds of question and you have
+21:46 
+
+21:46 no idea whether you are about to
+21:47 
+
+21:47 complete or not. So that's why you need
+21:49 
+
+21:49 some indications of the progress bar so
+21:52 
+
+21:52 that you know how much is left to
+21:54 
+
+21:54 complete the survey. Okay.
+21:58 
+
+21:58 All right. One of the comment is a
+21:60 
+
+21:60 feature also an epic in some situations
+22:03 
+
+22:03 or is an epic more weight? I would say
+22:05 
+
+22:05 epic is more weight. Okay. Uh it's a
+22:08 
+
+22:08 higher level of the uh oh you mean
+22:11 
+
+22:11 feature and epic. Sorry. Oh h my brain
+22:14 
+
+22:14 is not working well today. I mean I
+22:17 
+
+22:17 understood the epic and the user story.
+22:19 
+
+22:19 Okay. So epic is uh larger or broader
+22:22 
+
+22:22 than the user story. All right. So in my
+22:25 
+
+22:25 workflow there are often a series of
+22:27 
+
+22:27 stories in the backlog. When I pick the
+22:30 
+
+22:30 ticket up I will do some requirements
+22:32 
+
+22:32 technical analysis and tickets will
+22:34 
+
+22:34 often become an AIC in its own right
+22:37 
+
+22:37 with supporting tasks for activities
+22:40 
+
+22:40 like defining schemas as well as stories
+22:43 
+
+22:43 for specific features. Yes, you are
+22:45 
+
+22:45 correct. Okay. So, sometimes um
+22:48 
+
+22:48 uh there there is um it's about
+22:51 
+
+22:51 continuous uh
+22:54 
+
+22:54 improvement or development uh in evolve
+22:57 
+
+22:57 uh over time. Okay, there's nothing
+22:59 
+
+22:59 right, there's nothing wrong. Sometime
+23:01 
+
+23:01 the first uh uh user story that we
+23:04 
+
+23:04 create looks like user story but later
+23:06 
+
+23:06 on it we can you know move up as an apic
+23:09 
+
+23:09 as well. For example, let's say
+23:12 
+
+23:12 prioritize. Oh yeah, this uh looks like
+23:15 
+
+23:15 a good feature. Let's uh prioritize this
+23:17 
+
+23:17 as the real feature. Let's uh put more
+23:20 
+
+23:20 resources on this feature and break it
+23:21 
+
+23:21 down into multiple user story and ship
+23:24 
+
+23:24 it. Right, it is also possible. Yeah,
+23:27 
+
+23:27 but the question for yourself whether it
+23:30 
+
+23:30 a feature or an epic, right? Ah, that's
+23:33 
+
+23:33 a good question. Okay, so based on this
+23:35 
+
+23:35 figure actually the feature is larger
+23:37 
+
+23:37 than the epic now. Okay, it actually
+23:39 
+
+23:39 answer your question.
+23:42 
+
+23:42 Yep. All right.
+23:47 
+
+23:47 And okay. Now we will talk about the
+23:50 
+
+23:50 invest principle. Okay. As I told you,
+23:53 
+
+23:53 good users good good user stories uh
+23:57 
+
+23:57 should be independent. That means they
+23:60 
+
+23:60 are self-contained and can be uh stand
+24:02 
+
+24:02 alone as well. All right. Uh it should
+24:06 
+
+24:06 be negotiable. That means they are very
+24:08 
+
+24:08 easy to chain. They are very easy to
+24:10 
+
+24:10 discard. They are easy to replace. They
+24:13 
+
+24:13 can be easily prioritized as well. Okay.
+24:16 
+
+24:16 They must be valuable. All right. Uh
+24:20 
+
+24:20 they should describe something that the
+24:21 
+
+24:21 end user cares about. Why do we need
+24:24 
+
+24:24 this feature? For what? For what reason?
+24:26 
+
+24:26 Okay. It should be estimable. That mean
+24:29 
+
+24:29 it should be sufficiently well
+24:31 
+
+24:31 understood or or well defined that the
+24:33 
+
+24:33 team can estimate how long they take uh
+24:36 
+
+24:36 to implement it. Right.
+24:39 
+
+24:39 And the user size should be small enough
+24:41 
+
+24:41 to be able to be confident about
+24:43 
+
+24:43 estimate. Okay. Like this task this kind
+24:46 
+
+24:46 of thing we should take uh it should
+24:49 
+
+24:49 take like uh a day or uh you know uh a
+24:55 
+
+24:55 week or three days that kind of thing
+24:56 
+
+24:56 okay to complete and it should be
+24:58 
+
+24:58 testable as well. It need to be uh able
+25:01 
+
+25:01 to uh ensure that the when the user
+25:04 
+
+25:04 sorry has been implemented. So how
+25:06 
+
+25:06 should we test it right? Okay. Uh
+25:11 
+
+25:11 yeah. So what does it mean independent?
+25:15 
+
+25:15 Okay. Independent means that the user
+25:17 
+
+25:17 story should not depend okay on the
+25:20 
+
+25:20 other uh user story.
+25:24 
+
+25:24 Let me give an example.
+25:27 
+
+25:27 as a user, I want to uh I want a check
+25:31 
+
+25:31 out uh system that uh so that I can pay
+25:34 
+
+25:34 the money with the credit card. Okay. Uh
+25:39 
+
+25:39 and another story as a as a customer I
+25:44 
+
+25:44 want to pay the credit card using the
+25:47 
+
+25:47 master card and the visa
+25:51 
+
+25:51 so that I can collect the point. Okay. I
+25:54 
+
+25:54 would say that this kind of two user
+25:56 
+
+25:56 stories they are dependent to each other
+25:58 
+
+25:58 right or another bad user story. Okay.
+26:03 
+
+26:03 As a customer after I complete the
+26:07 
+
+26:07 payment I want a receipt so that I know
+26:11 
+
+26:11 uh how much do I pay or what items do I
+26:14 
+
+26:14 buy. So the receipt okay user story here
+26:20 
+
+26:20 is actually depends on the check out
+26:22 
+
+26:22 one. Does it make sense? It's really not
+26:24 
+
+26:24 a good user story because it's not in
+26:28 
+
+26:28 it's not dependent. Sorry, it's not
+26:30 
+
+26:30 independent enough. Okay.
+26:33 
+
+26:33 Yeah. So good uh user sorry it should uh
+26:37 
+
+26:37 bebleble to move around uh around the
+26:41 
+
+26:41 the backlog or Okay. Yep. And or between
+26:46 
+
+26:46 the releases as well. Okay. negotiable
+26:49 
+
+26:49 the you the good user sorry uh should be
+26:52 
+
+26:52 able to you know be modified extend or
+26:54 
+
+26:54 deleted. So sometimes um yeah
+26:57 
+
+26:57 requirement change over time when you
+26:60 
+
+26:60 discuss with the client. Sometime they
+27:01 
+
+27:01 don't want this kind of thing anymore.
+27:03 
+
+27:03 So it should be uh deleted easily uh or
+27:08 
+
+27:08 yeah or priori priority change that kind
+27:11 
+
+27:11 of thing. Okay. So it should be
+27:12 
+
+27:12 negotiable very very easy to understand
+27:15 
+
+27:15 here. Yeah. And most importantly, we
+27:19 
+
+27:19 want the user story to be valuable as
+27:21 
+
+27:21 well. It should describe what the value
+27:24 
+
+27:24 that this kind of feature is actually
+27:26 
+
+27:26 add to the customer or the system. Okay.
+27:30 
+
+27:30 For example, uh not uh I cannot come up
+27:34 
+
+27:34 with a bad user story here. Sorry.
+27:38 
+
+27:38 Okay. So, it should be valuable. You
+27:40 
+
+27:40 need to know when you draft the user
+27:43 
+
+27:43 story first, why do we need it? Okay.
+27:46 
+
+27:46 And what is the value? Yeah. And it
+27:50 
+
+27:50 should be estimable. Uh as I told you
+27:52 
+
+27:52 before, it should be small enough.
+27:53 
+
+27:53 Otherwise, let's say if I say I want a
+27:57 
+
+27:57 check out uh feature, then it is too
+28:01 
+
+28:01 large and it cannot be estimable. It
+28:04 
+
+28:04 cannot be finished within one sprint as
+28:06 
+
+28:06 well. That kind of thing, right? Okay.
+28:08 
+
+28:08 It should be small. Yeah. So that's what
+28:10 
+
+28:10 and it should be testable. Okay. I think
+28:14 
+
+28:14 I capture everything. Let's take a look
+28:16 
+
+28:16 at the let's do some poll uh everywhere
+28:20 
+
+28:20 quiz activities together. All right. Uh
+28:24 
+
+28:24 first question
+28:26 
+
+28:26 everyone just go to the pole.com
+28:31 
+
+28:31 uh fit5136
+28:34 
+
+28:34 and let me check some configuration.
+28:37 
+
+28:37 Looks like yep you can respond. Activate
+28:40 
+
+28:40 again.
+28:41 
+
+28:41 Present
+28:46 
+
+28:46 Can you Okay, someone already All right.
+28:48 
+
+28:48 Yep.
+30:29 
+
+30:29 Thank you. Okay. Someone told me that I
+30:31 
+
+30:31 am muted. Oh dear. Okay.
+30:35 
+
+30:35 Ah. Okay. So the thank you so much. Uh
+30:38 
+
+30:38 so the correct answer is uh choice uh B.
+30:42 
+
+30:42 Okay. B implement a payment gateway. So
+30:45 
+
+30:45 as I told you uh the question is really
+30:48 
+
+30:48 about an epic is not the user sorry.
+30:51 
+
+30:51 Okay. So definitely should not be either
+30:53 
+
+30:53 A or C. All right. Optimize page load
+30:57 
+
+30:57 time. I'm not really sure whether this
+30:58 
+
+30:58 is really um uh uh the the the real
+31:03 
+
+31:03 feature or not. Okay. This is more like
+31:06 
+
+31:06 uh a task that okay uh yeah the page
+31:10 
+
+31:10 load time is way too slow. Can someone
+31:12 
+
+31:12 just optimize it please? Okay. This is
+31:14 
+
+31:14 like a task under something. Okay. Uh
+31:17 
+
+31:17 yeah. All right. Next. So the ch the
+31:20 
+
+31:20 answer is uh B. Okay.
+31:26 
+
+31:26 Okay. Next. Uh what is a user story? Go
+31:28 
+
+31:28 for it.
+32:17 
+
+32:17 Okay.
+32:22 
+
+32:22 Okay. I'm going to pause the the quiz.
+32:25 
+
+32:25 Okay. Lock this one and see the respond.
+32:27 
+
+32:27 Okay. So, the answer clearly A. Can we
+32:30 
+
+32:30 get 100%? Uh not really. Okay. 93. But
+32:34 
+
+32:34 the majority of
+32:37 
+
+32:37 get it correct that uh user story is
+32:42 
+
+32:42 actually a narrative descriptions of a
+32:44 
+
+32:44 software feature from the perspective.
+32:45 
+
+32:45 Okay. It's not the detail technification
+32:48 
+
+32:48 at all. Once you write a user story, you
+32:51 
+
+32:51 can write the detail uh development pan
+32:55 
+
+32:55 or the technical uh work item as well.
+32:58 
+
+32:58 Okay. uh want to play the database and
+33:01 
+
+33:01 things like that. This is really not a
+33:02 
+
+33:02 user story. It doesn't convey the web
+33:06 
+
+33:06 user perspective that kind of thing.
+33:08 
+
+33:08 Okay. So, yeah.
+33:11 
+
+33:11 Next. All right. Okay. That that was
+33:14 
+
+33:14 fun. Who typically write user stories?
+33:19 
+
+33:19 Yeah. Cool.
+33:52 
+
+33:52 Let's try to get around 30 response. Can
+33:56 
+
+33:56 we do that? This is really easy.
+33:59 
+
+33:59 Yeah.
+34:05 
+
+34:05 Okay, one more, please.
+34:12 
+
+34:12 No, no one. Okay, that's okay.
+34:19 
+
+34:19 So, the answer uh to let me let me lock
+34:24 
+
+34:24 it. Okay, so the answer to this
+34:26 
+
+34:26 question, right, who typically write the
+34:28 
+
+34:28 user story, I think uh should be the
+34:31 
+
+34:31 dove. Okay. So, initially the the
+34:34 
+
+34:34 initial version may be written by the uh
+34:38 
+
+34:38 business analyst or the product but at
+34:42 
+
+34:42 the end of the day as I told you it is
+34:44 
+
+34:44 really the the team uh responsibility.
+34:47 
+
+34:47 We want to make sure that uh how can I
+34:49 
+
+34:49 say we we get the developers perspective
+34:51 
+
+34:51 we get the uh user perspective and the
+34:54 
+
+34:54 product owner perspective everyone.
+34:55 
+
+34:55 Okay. So it is really the cross
+34:57 
+
+34:57 functional team. Yeah that's the correct
+34:60 
+
+34:60 answer. Thank you. Beautiful.
+35:03 
+
+35:03 Okay. Next. What does the term uh story
+35:07 
+
+35:07 point refer to the AI? Ah, okay. Not
+35:12 
+
+35:12 yet. Not yet. Okay. I need then I need
+35:13 
+
+35:13 to talk about the uh hi story point. All
+35:18 
+
+35:18 right.
+35:27 
+
+35:27 One second.
+35:37 
+
+35:37 Okay, story point estimation.
+35:41 
+
+35:41 Uh first why do we need to estimate the
+35:43 
+
+35:43 story point? Okay, so you have the uh
+35:47 
+
+35:47 the user story. All right. And then then
+35:50 
+
+35:50 in terms of the project management, you
+35:53 
+
+35:53 need to prioritize like based on the
+35:56 
+
+35:56 given limited time frame first.
+35:59 
+
+35:59 how much effort that you that you are
+36:01 
+
+36:01 required to complete a task and based on
+36:03 
+
+36:03 the limited time frame that you have
+36:06 
+
+36:06 how many tasks that you can actually be
+36:08 
+
+36:08 delivered within that given time time
+36:10 
+
+36:10 frame. Okay, so that's the key point why
+36:13 
+
+36:13 do we need the story point estimation.
+36:15 
+
+36:15 Okay, the reason to do okay as uh
+36:19 
+
+36:19 presented in the lecture here, if you
+36:21 
+
+36:21 want to deliver the software on time,
+36:23 
+
+36:23 you need to be able to identify or
+36:26 
+
+36:26 figure out right like how long does it
+36:28 
+
+36:28 take to complete each of the feature
+36:30 
+
+36:30 each of the story point and then the
+36:32 
+
+36:32 cost or the time or the amount the
+36:35 
+
+36:35 amount of time that attribute to that
+36:37 
+
+36:37 feature it will become the cost of the
+36:39 
+
+36:39 software development pro. Okay.
+36:43 
+
+36:43 As a CEO in the software house, we need
+36:45 
+
+36:45 to estimate how much does it cost, how
+36:47 
+
+36:47 much do we uh expense on your salary and
+36:49 
+
+36:49 things like that. Everyone is running a
+36:51 
+
+36:51 business. Okay. Yeah. And however the
+36:55 
+
+36:55 estimation is so hard, right? Because
+36:58 
+
+36:58 one feature how do we know that uh yeah
+37:02 
+
+37:02 what what would be the technical part
+37:04 
+
+37:04 that is required and things like that.
+37:06 
+
+37:06 So yeah, so it is so difficult that's
+37:09 
+
+37:09 why we need to come up with some of the
+37:14 
+
+37:14 uh how can I say the uh the the
+37:18 
+
+37:18 mechanism to estimate the story point.
+37:20 
+
+37:20 Okay. Yeah. I will talk about that in
+37:22 
+
+37:22 the next few slide. Yeah.
+37:25 
+
+37:25 Yeah. So an examples of the why
+37:27 
+
+37:27 estimation is hard. Okay. Sometimes uh
+37:30 
+
+37:30 in the past people just estimate the
+37:33 
+
+37:33 effort based on the lines of code uh
+37:36 
+
+37:36 that a developer can write. Okay. But
+37:38 
+
+37:38 technically it's not right. Sometime one
+37:41 
+
+37:41 feature uh requires uh a large numbers
+37:44 
+
+37:44 of the lines of code uh but less
+37:46 
+
+37:46 thinking. Some features require lots of
+37:49 
+
+37:49 thinking but less uh amount of lines of
+37:51 
+
+37:51 code. So nothing is really accurate. So
+37:54 
+
+37:54 in the past people tend to uh measure
+37:57 
+
+37:57 the productivity through the lines of
+37:59 
+
+37:59 code per hour right but right now it
+38:01 
+
+38:01 should not okay it should not be like
+38:03 
+
+38:03 that and it should be uh about the uh
+38:07 
+
+38:07 the difficulty to implement or that's
+38:09 
+
+38:09 the real effort okay to implement a
+38:11 
+
+38:11 feature all right so some of them they
+38:14 
+
+38:14 are not really you know
+38:16 
+
+38:16 uh uh important okay however when you do
+38:19 
+
+38:19 the estimation is really about uh two
+38:22 
+
+38:22 aspect whether It is an absolute number
+38:25 
+
+38:25 or the relative uh number. Okay, an
+38:28 
+
+38:28 absolute number. For example, based on
+38:30 
+
+38:30 this feature, I need five days. Okay, I
+38:33 
+
+38:33 need five days and tax I need one day.
+38:35 
+
+38:35 That kind of thing. This is an absolute
+38:37 
+
+38:37 number. Absolute estimation. However,
+38:40 
+
+38:40 when we talk about the relative
+38:42 
+
+38:42 estimation, it means that uh task A
+38:46 
+
+38:46 takes me a lot longer than the task B.
+38:48 
+
+38:48 This is really relative. Okay. And
+38:52 
+
+38:52 yeah so like and then when we talk about
+38:55 
+
+38:55 the relative you can think about uh how
+38:58 
+
+38:58 many times that one task uh take more
+39:01 
+
+39:01 effort than another task okay is more
+39:03 
+
+39:03 relative to uh another task that kind of
+39:09 
+
+39:09 so two
+39:11 
+
+39:11 uh two types okay rel absolute and the
+39:15 
+
+39:15 rel
+39:17 
+
+39:17 to the okay the the the the real uh
+39:23 
+
+39:23 scheme. Okay. How should be estimate the
+39:24 
+
+39:24 story point? Okay. So some of the uh uh
+39:30 
+
+39:30 folks in the past uh they come up with
+39:32 
+
+39:32 the Fibonacci scheme. Okay. So basically
+39:35 
+
+39:35 we use the story point as a number 0 1 2
+39:38 
+
+39:38 3 4 5 6 7 8 9 10 here. Okay. But
+39:42 
+
+39:42 but as I told you sometime the story
+39:45 
+
+39:45 point is really about the relative
+39:48 
+
+39:48 estimation. When we use a story point
+39:50 
+
+39:50 use the Fibonacci scheme, it is about
+39:53 
+
+39:53 whether one story point
+39:57 
+
+39:57 let's say if a user story uh if the user
+40:00 
+
+40:00 story is one, right? It means that this
+40:03 
+
+40:03 user story is one is the the standard.
+40:09 
+
+40:09 Okay, there there's no relative yet.
+40:11 
+
+40:11 Sorry. User story one is like the
+40:14 
+
+40:14 standard. Okay. But when we say two, it
+40:16 
+
+40:16 means that this story takes two times
+40:19 
+
+40:19 that the user story one to implement.
+40:22 
+
+40:22 Okay. Does it make sense? Okay. Three
+40:25 
+
+40:25 means three times more. Five mean five
+40:28 
+
+40:28 times more. Okay. And in reality
+40:32 
+
+40:32 uh in real world practices, no one tend
+40:36 
+
+40:36 to go over eight. Okay. 13 is really
+40:40 
+
+40:40 something. First when you assign a user
+40:43 
+
+40:43 story to 13 uh 21 34 55 89 it means
+40:48 
+
+40:48 what? It means that that user story is
+40:51 
+
+40:51 not small enough. Okay. And then you
+40:53 
+
+40:53 need to break it down. Let's say within
+40:57 
+
+40:57 uh one week sprint you have two uh
+41:00 
+
+41:00 software engineers you know that how
+41:03 
+
+41:03 many story point uh in your capacity and
+41:08 
+
+41:08 then when you do the project management
+41:09 
+
+41:09 you need to prioritize okay if this task
+41:12 
+
+41:12 take one let's say in one week you can
+41:14 
+
+41:14 do 20 story point if this task take one
+41:17 
+
+41:17 we can take 20 of this right but some
+41:20 
+
+41:20 task take 13 the rest need to be like
+41:22 
+
+41:22 only seven of one story point instead
+41:25 
+
+41:25 Does it make sense? So when you assign
+41:27 
+
+41:27 the story point, it limit the it helps
+41:31 
+
+41:31 the project manager to limit the uh how
+41:34 
+
+41:34 can I say the limit the task that you're
+41:38 
+
+41:38 going to prioritize and uh move on to in
+41:41 
+
+41:41 progress uh for that sprint. Okay, make
+41:43 
+
+41:43 sense? Okay, so there are different uh
+41:47 
+
+41:47 scheme or mechanism or ways uh to uh
+41:50 
+
+41:50 assign the story point. One of them is
+41:53 
+
+41:53 the Fibonacci. Okay, another approach is
+41:56 
+
+41:56 to use the something called t-shirt
+41:58 
+
+41:58 size. Okay, t-shirt size just say smxl.
+42:03 
+
+42:03 Okay, and it means that s just like few
+42:06 
+
+42:06 hours. Ah, this t is very small. Ah, I
+42:08 
+
+42:08 can complete within a few hours, right?
+42:11 
+
+42:11 Or some task it is this is like a medium
+42:13 
+
+42:13 size. I need like a few days. Okay, at
+42:16 
+
+42:16 least a day or so to complete it. Okay,
+42:19 
+
+42:19 or some tasks uh is really large. uh it
+42:23 
+
+42:23 means that I need like a few weeks okay
+42:26 
+
+42:26 or some tag that is uh really um extra
+42:29 
+
+42:29 large okay then then it goes back to the
+42:33 
+
+42:33 question that whether that user story is
+42:35 
+
+42:35 small enough or not right when let's say
+42:39 
+
+42:39 if you have one week sprint when we
+42:41 
+
+42:41 assign a user story with the XL it means
+42:44 
+
+42:44 that that user story cannot be delivered
+42:47 
+
+42:47 within that one week sprint okay you
+42:49 
+
+42:49 need like more than a week already Okay.
+42:52 
+
+42:52 And then when
+42:55 
+
+42:55 Yeah. So by the end of the sprint then
+42:57 
+
+42:57 you really have no idea what would be
+42:60 
+
+42:60 the deliverables for that extra large
+43:02 
+
+43:02 user story. Okay. Does it make sense? It
+43:06 
+
+43:06 helps a lot. So okay using story point
+43:09 
+
+43:09 or t-shirt size can help you refine your
+43:11 
+
+43:11 user story as well. If you find that
+43:14 
+
+43:14 your backlog is full of L or XL uh story
+43:18 
+
+43:18 that mean you are not breaking down your
+43:20 
+
+43:20 story to finally enough before the
+43:22 
+
+43:22 sprint planning as I told you. Okay. So
+43:25 
+
+43:25 remember smaller stories are easier to
+43:28 
+
+43:28 estimate right and also easier to fit
+43:31 
+
+43:31 into the sprint as well. Okay.
+43:35 
+
+43:35 So if your user stories are nearly all
+43:37 
+
+43:37 small point okay maybe like full of s
+43:41 
+
+43:41 okay 20 of s then you might be breaking
+43:44 
+
+43:44 down too finely let's say oh uh for this
+43:48 
+
+43:48 task I need to open the vs code okay
+43:51 
+
+43:51 another task oh I'm going to connect to
+43:53 
+
+43:53 the database that's way too fine grade
+43:55 
+
+43:55 right so I think one uh optimal
+43:59 
+
+43:59 uh way to estimate a story point maybe
+44:02 
+
+44:02 you can uh estimate around whether this
+44:05 
+
+44:05 is like within a day or another one
+44:09 
+
+44:09 takes like more days to do that kind of
+44:12 
+
+44:12 thing right so my point if you want to
+44:16 
+
+44:16 uh represent the user sorry as a day I
+44:18 
+
+44:18 think this is a good good way to do for
+44:20 
+
+44:20 example this user sorry takes one that
+44:23 
+
+44:23 means take one day to complete two two
+44:26 
+
+44:26 days to complete three three days to
+44:28 
+
+44:28 complete 7 8 9 10 why it takes longer
+44:31 
+
+44:31 than one week that's a question Okay.
+44:35 
+
+44:35 All right. Does it make sense everyone?
+44:37 
+
+44:37 Okay. And however, right? Uh however,
+44:45 
+
+44:45 let me see the uh the the the
+44:50 
+
+44:50 okay the p let's do some activity before
+44:52 
+
+44:52 I move to the planning poker. Okay.
+44:55 
+
+44:55 Yeah. Activate
+44:58 
+
+44:58 person.
+45:01 
+
+45:01 One,
+45:03 
+
+45:03 two.
+45:06 
+
+45:06 Yep. This one is done.
+45:12 
+
+45:12 Yep. This one. No. Okay. All right. So,
+45:16 
+
+45:16 what does the term story point refer to
+45:20 
+
+45:20 in Agi estimation? All right. There we
+45:24 
+
+45:24 go.
+46:10 
+
+46:10 Okay. 24 response so far. 25.
+46:36 
+
+46:36 Okay, this one is easy. Let's move on.
+46:39 
+
+46:39 Uh let's see the respond. All right.
+46:43 
+
+46:43 So story point should be choice C. All
+46:47 
+
+46:47 right. Fantastic everyone. Uh basically
+46:50 
+
+46:50 the story point is a unit of measure
+46:52 
+
+46:52 representing the overall effort or
+46:54 
+
+46:54 complexity of a user story. Okay. It's
+46:57 
+
+46:57 not about the numbers of the task. Okay.
+46:60 
+
+46:60 is not the the time uh that uh will take
+47:04 
+
+47:04 to implement. Realistically the sorry
+47:07 
+
+47:07 point is like uh you know uh 0123 that
+47:10 
+
+47:10 kind of thing. But it doesn't mean that
+47:12 
+
+47:12 it refers to
+47:15 
+
+47:15 one day, one hour or one week. Okay, it
+47:19 
+
+47:19 it's not it is the the culture of the
+47:22 
+
+47:22 team or the team norm right that uh you
+47:25 
+
+47:25 need to decide what does it represent
+47:27 
+
+47:27 to. Okay. So in short, story point is
+47:31 
+
+47:31 just a unit of measure. Okay. Yep.
+47:35 
+
+47:35 Next. Okay. What is the invest acronym
+47:39 
+
+47:39 used for in relation to the user story?
+47:42 
+
+47:42 All right. There we go.
+48:15 
+
+48:15 This one is super easy as well.
+48:25 
+
+48:25 Okay. So,
+48:27 
+
+48:27 I'm going to pause in five,
+48:30 
+
+48:30 four.
+48:32 
+
+48:32 Hello. Can we have more response? Okay.
+48:35 
+
+48:35 What is the invest principle? Why do we
+48:38 
+
+48:38 need it? How does it relate to the user
+48:40 
+
+48:40 stories?
+48:45 
+
+48:45 Which one? Yeah.
+48:55 
+
+48:55 All right, let's uh lock the poll and
+48:59 
+
+48:59 then let's see the respond. Yep,
+49:01 
+
+49:01 majorities of the student got it right.
+49:04 
+
+49:04 It is the purpose uh the purpose of
+49:06 
+
+49:06 using the invest principles is to assess
+49:09 
+
+49:09 the quality of the user story. Okay, do
+49:11 
+
+49:11 you still remember what does it stand
+49:13 
+
+49:13 for? Okay. Independent,
+49:16 
+
+49:16 uh, negotiable,
+49:18 
+
+49:18 valuable, estimable, small, and
+49:21 
+
+49:21 testable. All right. Okay. Next. Woo! My
+49:26 
+
+49:26 goodness. Okay. I just told it.
+49:31 
+
+49:31 What does the I in invest stand for?
+49:33 
+
+49:33 Okay.
+49:35 
+
+49:35 What is that?
+49:57 
+
+49:57 Okay, let's move quick in five 4 3 2 1.
+50:03 
+
+50:03 All right.
+50:04 
+
+50:04 And
+50:08 
+
+50:08 okay, locked.
+50:10 
+
+50:10 So, it should be indep Wait,
+50:15 
+
+50:15 wait, wait, wait one second.
+50:19 
+
+50:19 Yep. So it should be independent. Okay,
+50:21 
+
+50:21 that's the correct answer. It's not
+50:23 
+
+50:23 about important. It's not incremental
+50:25 
+
+50:25 and it's not about the in-depth. Okay,
+50:27 
+
+50:27 if you go back to the slide, then you
+50:29 
+
+50:29 will have that answer. All right. Okay.
+50:32 
+
+50:32 Then next question. Which of the
+50:35 
+
+50:35 following statement best at the end?
+50:39 
+
+50:39 Okay. In the invest principles.
+50:42 
+
+50:42 Okay. What is that? Please let's get
+50:45 
+
+50:45 100% correct.
+51:29 
+
+51:29 Have you got the answer? Which of the
+51:30 
+
+51:30 following statement best describe the
+51:32 
+
+51:32 end in invest? Okay.
+51:35 
+
+51:35 Yep. I'm going to close this question in
+51:40 
+
+51:40 five 4 3 2 1.
+51:44 
+
+51:44 Okay.
+51:46 
+
+51:46 Yep. Let's see the respond. So, it
+51:50 
+
+51:50 should be negotiable, right? Choice C.
+51:54 
+
+51:54 All right. Let's see the response.
+51:58 
+
+51:58 Yep. D everyone. Okay. So, 71% of the
+52:03 
+
+52:03 student okay got it correct. Okay. And
+52:07 
+
+52:07 it's not about uh understood that kind
+52:09 
+
+52:09 of thing or it's not about small enough.
+52:11 
+
+52:11 It's not about the specific or design or
+52:13 
+
+52:13 will define it's about negotiable. Okay.
+52:16 
+
+52:16 Yeah.
+52:18 
+
+52:18 Okay. Next question. Why is it important
+52:22 
+
+52:22 for a user story to be valuable
+52:24 
+
+52:24 according to the invest principle? Why
+52:27 
+
+52:27 everyone
+53:07 
+
+53:07 Okay. So, I'm going to
+53:10 
+
+53:10 pause the this question. Okay. Lock this
+53:13 
+
+53:13 one in five 4 3 2 1. Okay.
+53:20 
+
+53:20 Let's see the respond. It helps
+53:22 
+
+53:22 prioritize work based on customer need.
+53:25 
+
+53:25 I think yes. Okay. I think yes. Okay.
+53:28 
+
+53:28 It's not about estimating the effort.
+53:30 
+
+53:30 Okay, it it it's not it's about the
+53:32 
+
+53:32 value. What is the value of this feature
+53:35 
+
+53:35 that we bring to the customer? Okay. And
+53:41 
+
+53:41 so once uh the user story when we write
+53:43 
+
+53:43 the value so that right what is the
+53:45 
+
+53:45 benefit then we can actually estimate
+53:48 
+
+53:48 the size of the benefit like for example
+53:52 
+
+53:52 when you want to develop uh a shopping
+53:56 
+
+53:56 application okay mobile shopping cart
+53:58 
+
+53:58 that kind of thing between the lock in
+54:02 
+
+54:02 feature and the shopping cart which one
+54:05 
+
+54:05 is more valuable for course application
+54:07 
+
+54:07 Do you get my point? Okay, lock in
+54:10 
+
+54:10 doesn't bring any money. Okay, lock in
+54:12 
+
+54:12 feature doesn't bring any income but the
+54:15 
+
+54:15 online shopping cart that's the main
+54:17 
+
+54:17 business for the coals. Okay, so that's
+54:19 
+
+54:19 why it's more valuable and they want to
+54:21 
+
+54:21 ensure that it is reliable. This feature
+54:24 
+
+54:24 is reliable and it never break in
+54:26 
+
+54:26 production at all. Right? Otherwise,
+54:29 
+
+54:29 they're going to lose the money. Okay.
+54:31 
+
+54:31 Yep. So valuable. That's an example.
+54:35 
+
+54:35 Great. Next uh which statement best
+54:38 
+
+54:38 describe the E in the invest principle.
+54:42 
+
+54:42 All right guys, what is that E in the
+54:47 
+
+54:47 invest principle?
+55:10 
+
+55:10 What is E?
+55:18 
+
+55:18 All right. So, I'm going to lock the
+55:20 
+
+55:20 question. Okay. Lock this question in.
+55:23 
+
+55:23 Five, four, three,
+55:26 
+
+55:26 two, one. Someone changed their mind.
+55:29 
+
+55:29 Okay. Yeah. Let's see the respond. So it
+55:33 
+
+55:33 should be choice D correct. Okay. So
+55:36 
+
+55:36 majorities of the student got it
+55:38 
+
+55:38 correct. Okay. E is about estimable.
+55:40 
+
+55:40 That's one of the invest principle.
+55:42 
+
+55:42 Okay. It's not about understandable
+55:45 
+
+55:45 estimate. It means that it should be
+55:48 
+
+55:48 yeah estimable. If uh you write
+55:51 
+
+55:51 something that is too
+55:53 
+
+55:53 uh too large then it's not estimable at
+55:57 
+
+55:57 all. Okay. Yeah. That's it.
+56:02 
+
+56:02 Okay. According to the invest principle,
+56:04 
+
+56:04 what do Okay. What does the S stand for?
+56:09 
+
+56:09 Okay. Go for it everyone. What does the
+56:12 
+
+56:12 S stand for?
+56:25 
+
+56:25 What does the S stand for?
+56:39 
+
+56:39 Okay.
+56:43 
+
+56:43 Yep. I'm going to lock this question in
+56:46 
+
+56:46 five, four, three, two, one. Anyone?
+56:52 
+
+56:52 Okay. Yep. Let's see the respond. Okay.
+56:55 
+
+56:55 It should be small. That's correct.
+56:57 
+
+56:57 Okay. That's exactly the correct answer,
+56:59 
+
+56:59 you know.
+57:01 
+
+57:01 So, it's not about sustainable. It's
+57:04 
+
+57:04 it's not about specific. It's not about
+57:06 
+
+57:06 significant. Um, but the the good user
+57:10 
+
+57:10 story should be small enough. Okay.
+57:11 
+
+57:11 Thank you. Thank you. Thank you. All
+57:13 
+
+57:13 right. Next. Okay.
+57:16 
+
+57:16 Which of the following is an example of
+57:19 
+
+57:19 a user story written using the as a user
+57:24 
+
+57:24 role? I want what is it go? So that
+57:28 
+
+57:28 benefit the format. Oh dear.
+57:34 
+
+57:34 Too obvious please.
+57:37 
+
+57:37 I need 100% correct.
+57:47 
+
+57:47 Okay. All right. Let's lock it and then
+57:49 
+
+57:49 see the respond. Choice C. Super clear.
+57:53 
+
+57:53 Thanks. Okay. Well done. Um, next. Okay.
+57:58 
+
+57:58 As a user, I want to be able to log the
+58:02 
+
+58:02 system using my email and password so
+58:05 
+
+58:05 that I can access my account securely.
+58:08 
+
+58:08 Well,
+58:12 
+
+58:12 so does it follow the invest principles
+58:16 
+
+58:16 or this one actually
+58:20 
+
+58:20 invest principle?
+58:23 
+
+58:23 Is this a good one or this is a bad one?
+58:26 
+
+58:26 Okay.
+58:53 
+
+58:53 Okay. Let's see the respond uh from
+58:55 
+
+58:55 everyone. All right.
+58:58 
+
+58:58 Yeah, I I think this is a good one.
+59:00 
+
+59:00 Right. First, if clearly describe. Okay.
+59:03 
+
+59:03 Let's take a look at the invest princ
+59:06 
+
+59:06 principle one by one. Is it independent?
+59:08 
+
+59:08 Yes. I want to lock it. Okay. It doesn't
+59:11 
+
+59:11 depend on anything, right? Uh
+59:14 
+
+59:14 negotiable. Is it negotiable? Yes.
+59:17 
+
+59:17 Right. Okay. Because maybe we don't need
+59:19 
+
+59:19 this feature as a first priority, but we
+59:21 
+
+59:21 can do something else first. Okay. Uh
+59:24 
+
+59:24 variable does it describe any value?
+59:27 
+
+59:27 Yes, because so that I can access my
+59:28 
+
+59:28 account securely. Okay. Uh is it
+59:31 
+
+59:31 estimable? Yeah, login feature. Uh it's
+59:34 
+
+59:34 quite clear using uh email and password.
+59:36 
+
+59:36 It is detailed enough as well. Is it
+59:38 
+
+59:38 small? Yes. Just login box. Is it
+59:41 
+
+59:41 testable? Yes. You have like a master
+59:44 
+
+59:44 username and password. You can test the
+59:46 
+
+59:46 system whether you can log into the
+59:48 
+
+59:48 system or not. Okay. Yeah. Super easy.
+59:52 
+
+59:52 All right, next question. As a user, I
+59:55 
+
+59:55 want to click. I want a button to click.
+59:59 
+
+59:59 So, which principle
+60:02 
+
+60:02 that this user story why OLED?
+60:08 
+
+60:08 Okay, that's fun.
+60:12 
+
+60:12 What's wrong in chart? What's wrong with
+60:14 
+
+60:14 this user story? Okay.
+60:27 
+
+60:27 There might be many answers. Okay. But I
+60:30 
+
+60:30 think try to get the most important one.
+60:33 
+
+60:33 Okay. Try to get the most important one.
+60:43 
+
+60:43 All right.
+60:45 
+
+60:45 I'm going to lock the
+60:49 
+
+60:49 Hold now. Okay. In five, four, 3, 2, 1.
+60:56 
+
+60:56 Okay. What do you guys think? It should
+60:59 
+
+60:59 be C. Okay. I I think so. I I from my
+61:03 
+
+61:03 feeling this is really about C. Okay.
+61:06 
+
+61:06 Before we estimate anything, I think the
+61:08 
+
+61:08 first question, what is the value of
+61:10 
+
+61:10 this button? Okay. Like seriously, why
+61:14 
+
+61:14 do we need this button? Okay. to click.
+61:17 
+
+61:17 Can someone explain me more? Okay. So
+61:19 
+
+61:19 that means when you do the assignment,
+61:21 
+
+61:21 don't write any kind of user story like
+61:24 
+
+61:24 this. Okay, please. All right. Next.
+61:27 
+
+61:27 Okay. Uh, as a user, I want a pop-up
+61:32 
+
+61:32 confirmation when deleting an item.
+61:35 
+
+61:35 Okay. So, what's wrong? What's wrong
+61:38 
+
+61:38 with this uh uh user story?
+61:45 
+
+61:45 Mhm.
+62:13 
+
+62:13 Oh, someone changed their mind again.
+62:15 
+
+62:15 Okay.
+62:17 
+
+62:17 All right. Uh let's uh I'm I'm going to
+62:20 
+
+62:20 lock uh the the poll now. Okay. In five,
+62:23 
+
+62:23 four, three, two, one. Okay. So, let's
+62:27 
+
+62:27 see. The majorities of the
+62:31 
+
+62:31 vote goes to
+62:34 
+
+62:34 H either
+62:37 
+
+62:37 independent or valuable. All right.
+62:40 
+
+62:40 Okay.
+62:42 
+
+62:42 Uh yes, I agree. Okay. I agree. Uh
+62:45 
+
+62:45 actually I I would say it is both.
+62:48 
+
+62:48 Right. Let's analyze one by one. Okay.
+62:51 
+
+62:51 First is not uh independent because it
+62:54 
+
+62:54 says when deleting an item. This is not
+62:57 
+
+62:57 a good one. Okay. Okay. and it doesn't
+63:01 
+
+63:01 say what is the value of the pop-up
+63:04 
+
+63:04 confirmation as well. So it breaks the
+63:07 
+
+63:07 it violates the variable part. Okay.
+63:11 
+
+63:11 So it's clear that yeah this one uh is
+63:15 
+
+63:15 uh not uh independent enough and there's
+63:18 
+
+63:18 no value attached to it as well. That's
+63:20 
+
+63:20 why it's not estimable but whatsoever.
+63:23 
+
+63:23 Yeah, I think the key uh answer to this
+63:27 
+
+63:27 uh uh question is both okay independent
+63:30 
+
+63:30 and the variable. Yeah, I agree. All
+63:32 
+
+63:32 right, next.
+63:35 
+
+63:35 Um yeah, what is the planning poker?
+63:37 
+
+63:37 Okay, now
+63:40 
+
+63:40 there we go. Planning poker. Okay, so
+63:43 
+
+63:43 why do we need the planning poker?
+63:45 
+
+63:45 Right? Sometimes uh as I told you when
+63:48 
+
+63:48 we craft the user story is a uh we going
+63:52 
+
+63:52 to do it during the cross functional
+63:54 
+
+63:54 team. It means that there are lots of
+63:55 
+
+63:55 stakeholder lots of team members and
+63:58 
+
+63:58 sometime they have say yeah this user
+64:01 
+
+64:01 sorry I need five days okay but the
+64:04 
+
+64:04 product owner say oh can you do one day
+64:07 
+
+64:07 okay or the UI said the UI designer said
+64:11 
+
+64:11 no no no I feel maybe three day that's
+64:14 
+
+64:14 enough right like dev why you take uh
+64:17 
+
+64:17 five days that kind of thing so uh one
+64:20 
+
+64:20 of the reason of using the planning
+64:23 
+
+64:23 poker is to uh help the team to find a
+64:26 
+
+64:26 consensus uh in the user story for a
+64:29 
+
+64:29 given user story. Okay. So basically it
+64:32 
+
+64:32 is a gamify technique for estimating
+64:34 
+
+64:34 user story. It is designed to avoid the
+64:36 
+
+64:36 moral sapping arguments. Yeah. Don't
+64:38 
+
+64:38 fight within the team. Just estimate the
+64:41 
+
+64:41 user story point. Why you need to fight
+64:43 
+
+64:43 so bad? Okay. We don't need to do that.
+64:47 
+
+64:47 It is decide to get around several of
+64:49 
+
+64:49 cognitive bias uh that make accurate
+64:52 
+
+64:52 estimation hard. Okay. And uh planning
+64:55 
+
+64:55 poker is developed uh to as a uh it it
+65:01 
+
+65:01 is actually based on the consensus of
+65:03 
+
+65:03 the team. Okay. So everyone need to
+65:05 
+
+65:05 agrees on on this one. Okay. On on the
+65:08 
+
+65:08 uh user story. Okay. So uh it is
+65:11 
+
+65:11 actually derived from uh a form based
+65:14 
+
+65:14 technique called Yband deli that was
+65:17 
+
+65:17 invented by Barry Beam uh in the 1970
+65:21 
+
+65:21 and 1980. Okay. So just in case you
+65:23 
+
+65:23 don't know uh Barry Beam Barry Beam is a
+65:26 
+
+65:26 top professor but he already passed away
+65:29 
+
+65:29 okay from the uh uh University of
+65:31 
+
+65:31 Southern uh California USC in the u uh
+65:36 
+
+65:36 USA okay and he is one of the legion uh
+65:40 
+
+65:40 professor in software engineering and uh
+65:43 
+
+65:43 at the time he uh pioneer lots of
+65:46 
+
+65:46 research around effort estimation and
+65:48 
+
+65:48 things like that as well. Okay. So, but
+65:51 
+
+65:51 anyway, uh it is actually first
+65:52 
+
+65:52 described by James Granning in 20 uh
+65:55 
+
+65:55 2022
+65:57 
+
+65:57 and current version was designed and
+65:59 
+
+65:59 popular rise by Mike Con. Okay. So,
+66:03 
+
+66:03 let's see how the planning poker works.
+66:06 
+
+66:06 Okay. So, first all right as a product
+66:10 
+
+66:10 owner
+66:11 
+
+66:11 I'm going to read the user story. Okay.
+66:15 
+
+66:15 As a blah blah blah blah blah. Okay.
+66:17 
+
+66:17 everyone how much does it uh do you what
+66:20 
+
+66:20 what would be the appropriate user sorry
+66:22 
+
+66:22 for this task that's a team estimate
+66:24 
+
+66:24 right okay so let's get the team and the
+66:27 
+
+66:27 product owner together but so this card
+66:30 
+
+66:30 sorry first make a list of the user
+66:32 
+
+66:32 sorry going to the estimate in this
+66:34 
+
+66:34 session second get the team and the
+66:36 
+
+66:36 product owner together give each of the
+66:39 
+
+66:39 participant a deck of planning poker
+66:41 
+
+66:41 card oh that's a card okay this card
+66:44 
+
+66:44 should show the story size uh your team
+66:46 
+
+66:46 use. Okay, one per card and a deck has
+66:49 
+
+66:49 one card of each size in it. Okay, and
+66:52 
+
+66:52 decks can be purchased from many many
+66:54 
+
+66:54 different sellers. Okay, can also make
+66:57 
+
+66:57 your own using the index card as well.
+66:59 
+
+66:59 And each user story is estimated in one
+67:02 
+
+67:02 rounds of the planning poker. So my
+67:04 
+
+67:04 point okay let's say you have a card in
+67:06 
+
+67:06 the deck you
+67:09 
+
+67:09 based on this given user story you put
+67:12 
+
+67:12 down the card okay how how much uh what
+67:14 
+
+67:14 would be the appropriate user story
+67:16 
+
+67:16 point for this uh given uh for this
+67:19 
+
+67:19 given user story and if uh there's a
+67:22 
+
+67:22 disagreement the team need to discuss
+67:25 
+
+67:25 and then uh try again and then repeat
+67:27 
+
+67:27 the consensus okay repeat until the
+67:30 
+
+67:30 consensus is reached okay so that's the
+67:32 
+
+67:32 planning booker All right everyone.
+67:36 
+
+67:36 So around what around of the planning
+67:39 
+
+67:39 poker. Okay. During the round, right? Uh
+67:42 
+
+67:42 I think first the product owner will
+67:44 
+
+67:44 talks uh to the team through the user
+67:46 
+
+67:46 story. The during the the discussion
+67:49 
+
+67:49 here uh in the number three the team
+67:51 
+
+67:51 discuss. Okay. The team can ask question
+67:54 
+
+67:54 until each member each member is
+67:56 
+
+67:56 reasonably sure that they know what
+67:59 
+
+67:59 their estimate will be. Okay. So in
+68:02 
+
+68:02 short you have team you have a deck of
+68:04 
+
+68:04 card okay and then you estimate the
+68:08 
+
+68:08 story point using that card and then if
+68:11 
+
+68:11 uh it's not closely alive with each
+68:14 
+
+68:14 other that kind of thing then you try to
+68:15 
+
+68:15 discuss right oh yeah this one takes uh
+68:18 
+
+68:18 takes more effort and blah blah blah and
+68:20 
+
+68:20 thing like like that and then okay let's
+68:22 
+
+68:22 try to uh uh repeat the estimate again
+68:27 
+
+68:27 okay that do the pending poker again and
+68:30 
+
+68:30 then repeat until the uh contest sus is
+68:33 
+
+68:33 reached. Okay, that's all. Okay, that's
+68:35 
+
+68:35 a planning poker.
+68:37 
+
+68:37 All right.
+68:40 
+
+68:40 Okay, I think the uh I got a video very
+68:42 
+
+68:42 nice video to explain how does the uh
+68:45 
+
+68:45 planning poker works, right?
+68:50 
+
+68:50 >> Subscribe to our channel and press the
+68:52 
+
+68:52 bell icon to stay updated with knowledge
+68:54 
+
+68:54 hut.
+68:55 
+
+68:55 >> Hello and welcome to Knowledge Hut. In
+68:57 
+
+68:57 this video, we will be discussing a very
+68:59 
+
+68:59 popular agile estimation technique
+69:01 
+
+69:01 called planning poker. Let's begin with
+69:04 
+
+69:04 understanding what is meant by
+69:06 
+
+69:06 estimation. In software development, an
+69:09 
+
+69:09 estimate consists of a quantified
+69:11 
+
+69:11 evaluation of the effort which is
+69:14 
+
+69:14 necessary to carry out a given
+69:16 
+
+69:16 development task. This is most often
+69:18 
+
+69:18 expressed in terms of duration. The
+69:21 
+
+69:21 intent here is to aggregate many
+69:23 
+
+69:23 individual estimates so as to obtain an
+69:26 
+
+69:26 indication of the overall duration,
+69:28 
+
+69:28 effort or cost of a software project.
+69:31 
+
+69:31 Planning poker is a consensusbased
+69:33 
+
+69:33 estimate technique. In agile, it is used
+69:36 
+
+69:36 to estimate the product backlog, story
+69:38 
+
+69:38 points, ideal days, or any other
+69:41 
+
+69:41 estimating unit can be used with
+69:43 
+
+69:43 planning poker. So, how do you use
+69:46 
+
+69:46 planning poker for agile estimation and
+69:48 
+
+69:48 planning? At the start of the planning
+69:50 
+
+69:50 poker session, every person in the team
+69:52 
+
+69:52 holds a deck of planning poker cards.
+69:55 
+
+69:55 Each card contains a value like 0, 1, 2,
+69:58 
+
+69:58 3, 5, 8, 13, 20, 40, and 100. The
+70:04 
+
+70:04 product owner or customer then reads an
+70:06 
+
+70:06 agile user story or describes a feature
+70:09 
+
+70:09 to the estimators. Here the term
+70:11 
+
+70:11 estimators means the whole team. The
+70:14 
+
+70:14 estimators discuss the feature to
+70:16 
+
+70:16 clearly understand all of its aspects.
+70:19 
+
+70:19 When they are done with discussing the
+70:20 
+
+70:20 features, each estimator privately
+70:23 
+
+70:23 selects one card to represent his or her
+70:25 
+
+70:25 estimate. All cards are then revealed at
+70:28 
+
+70:28 the same time. If the value selected by
+70:31 
+
+70:31 all the estimators is the same, then
+70:33 
+
+70:33 that value becomes the estimate for the
+70:35 
+
+70:35 story. If not, then all estimators
+70:38 
+
+70:38 discuss their estimates further. The
+70:40 
+
+70:40 estimators who selected the highest and
+70:43 
+
+70:43 lowest value should especially share
+70:45 
+
+70:45 their reasons. After further discussion,
+70:47 
+
+70:47 each estimator reselects an estimate
+70:50 
+
+70:50 card and all cards are again revealed at
+70:52 
+
+70:52 the same time. This process continues
+70:55 
+
+70:55 until the consensus of all the
+70:57 
+
+70:57 estimators is achieved. When everyone is
+70:60 
+
+70:60 holding up the same number, we are done.
+71:02 
+
+71:02 That number is written as the estimate
+71:04 
+
+71:04 and we move on. But if the numbers are
+71:07 
+
+71:07 different, we discuss it and estimate
+71:09 
+
+71:09 again. When there is a tie in the voting
+71:12 
+
+71:12 between two sizes which are consecutive,
+71:14 
+
+71:14 for example, five and eight, just pick
+71:16 
+
+71:16 the larger size and move on. It saves a
+71:18 
+
+71:18 lot of time and also saves the team from
+71:20 
+
+71:20 the perils of running out of time due to
+71:23 
+
+71:23 an underestimation of the size of the
+71:25 
+
+71:25 task. If the difference between the
+71:27 
+
+71:27 estimates is very large, for example,
+71:29 
+
+71:29 three out of the four people are holding
+71:31 
+
+71:31 five and one person is holding a 100,
+71:34 
+
+71:34 then there is clearly either a product
+71:36 
+
+71:36 uncertainty or technical uncertainty
+71:39 
+
+71:39 regarding the task. In such a case, it
+71:41 
+
+71:41 is better to put the story aside and
+71:43 
+
+71:43 come back in the next meeting after
+71:45 
+
+71:45 doing proper research. So, this was how
+71:48 
+
+71:48 you play planning poker for agile
+71:50 
+
+71:50 estimation and planning. Don't forget to
+71:53 
+
+71:53 subscribe to our channel for more such
+71:54 
+
+71:54 informative video.
+71:56 
+
+71:56 >> Okay, that's right. So that's the uh the
+71:59 
+
+71:59 short summary of the uh planning poker.
+72:02 
+
+72:02 Then let's do some quiz. Okay, together.
+72:06 
+
+72:06 Or what about let me see how many slides
+72:08 
+
+72:08 do I have? Oh, that's a bunch.
+72:12 
+
+72:12 Yeah.
+72:14 
+
+72:14 So next is about uh
+72:21 
+
+72:21 planning poker. Where is that? There we
+72:24 
+
+72:24 go.
+72:27 
+
+72:27 Okay.
+72:30 
+
+72:30 What is the planning poker everyone?
+73:08 
+
+73:08 Okay. So, I'm going to move on. Uh let's
+73:11 
+
+73:11 see what would be the answer. Okay. And
+73:13 
+
+73:13 see if everyone can answer correctly or
+73:15 
+
+73:15 not. Clearly, uh planning poker should
+73:18 
+
+73:18 be the answer. A. Okay. It is a card
+73:21 
+
+73:21 game used to estimate the effort or
+73:23 
+
+73:23 relative size of the user story. It's
+73:25 
+
+73:25 not a technique to assign the task to
+73:27 
+
+73:27 the team member. Not at all. It's not a
+73:30 
+
+73:30 method uh for tracking the project uh
+73:32 
+
+73:32 progress as well. That's really the cut
+73:34 
+
+73:34 one. Okay. Yeah. Next. Uh what is the
+73:39 
+
+73:39 purpose of the prioritizing user story?
+73:41 
+
+73:41 Maybe I should continue. Yeah.
+73:46 
+
+73:46 Okay. So I talk about the uh planning
+73:49 
+
+73:49 poker already when um the uh the the the
+73:54 
+
+73:54 consensus cannot reach and then that's
+73:56 
+
+73:56 why no sorry you you need to do the
+73:59 
+
+73:59 planning poker uh the game until the
+74:01 
+
+74:01 consensus is reached and then you uh
+74:04 
+
+74:04 assign that user story to that uh to
+74:07 
+
+74:07 that user assign the story point to that
+74:10 
+
+74:10 user story. Okay. However, I also
+74:12 
+
+74:12 mentioned about the uh t-shirt size uh
+74:17 
+
+74:17 technique as well. This one, okay,
+74:19 
+
+74:19 small, medium, large or extra large.
+74:21 
+
+74:21 That's also another technique as well.
+74:23 
+
+74:23 And the benefit of uh using this kind of
+74:27 
+
+74:27 thing, you know, you is kind of like a
+74:30 
+
+74:30 have a more cost grain of the user
+74:33 
+
+74:33 story. You can either think that um the
+74:37 
+
+74:37 small could have like a user stories of
+74:40 
+
+74:40 one, two or three. Medium could be like
+74:42 
+
+74:42 58 that kind of thing and large is like
+74:44 
+
+74:44 13 20 you know that kind of thing right.
+74:47 
+
+74:47 So you can this is more like an another
+74:50 
+
+74:50 abstract of the user story point as
+74:52 
+
+74:52 well. Okay.
+74:54 
+
+74:54 Another approach uh I call it uh the
+74:57 
+
+74:57 bucket system. Okay. So it means that
+75:00 
+
+75:00 this is more like a Trello Trello or the
+75:03 
+
+75:03 KBAN ball. Okay, you have a column and
+75:06 
+
+75:06 basically it's a column of the number.
+75:09 
+
+75:09 Okay, the bucket zero means zero effort.
+75:13 
+
+75:13 Okay, zero user story. The bucket one uh
+75:17 
+
+75:17 story point one. Okay, bucket five,
+75:19 
+
+75:19 story point five, bucket eight, story
+75:21 
+
+75:21 point 8 and so on and so forth. Okay,
+75:24 
+
+75:24 then you know right
+75:26 
+
+75:26 majority of the task they are they
+75:29 
+
+75:29 belong to the bucket one okay small task
+75:32 
+
+75:32 or the large one okay you like with this
+75:36 
+
+75:36 kind of visualization you actually have
+75:38 
+
+75:38 a better idea whether the large task
+75:42 
+
+75:42 have been broken down into the smaller
+75:44 
+
+75:44 uh work item or not so that developers
+75:47 
+
+75:47 can you know pick up the task and work
+75:49 
+
+75:49 on it. Does it make sense? Okay, this is
+75:51 
+
+75:51 another estimation technique. That's it.
+75:54 
+
+75:54 Okay, but how your team is going to use
+75:57 
+
+75:57 uh that's really up to the the team as
+75:59 
+
+75:59 well. All right. So, next question. Why
+76:03 
+
+76:03 do we need to estimate? I'm going to
+76:05 
+
+76:05 talk about the benefits of using the
+76:07 
+
+76:07 story point. Okay. So, one of the key
+76:10 
+
+76:10 benefit here is to estimate the
+76:12 
+
+76:12 velocities of the team. All right. Let's
+76:15 
+
+76:15 say we start a sprint and then
+76:21 
+
+76:21 by the end of the week, you haven't
+76:24 
+
+76:24 complete any uh of the story point. Does
+76:28 
+
+76:28 it make sense? And then it means that
+76:30 
+
+76:30 the vality of the team is like zero.
+76:34 
+
+76:34 Does it make sense? Okay. So when you
+76:36 
+
+76:36 assign the story point when it is
+76:39 
+
+76:39 complete, you know whether uh the team
+76:41 
+
+76:41 is on the right trajectory or not.
+76:43 
+
+76:43 That's the velocities of the team. Okay.
+76:46 
+
+76:46 And it helps the project manager or the
+76:49 
+
+76:49 the the whatsoever right okay management
+76:53 
+
+76:53 understand uh whether this team is un
+76:56 
+
+76:56 under the risk or not is at the high
+76:58 
+
+76:58 risk or low risk that kind of thing.
+77:00 
+
+77:00 Okay. So the velocity helps um help uh
+77:05 
+
+77:05 the project project manager in terms of
+77:07 
+
+77:07 the managing the project. All right.
+77:09 
+
+77:09 about uh the the the speed of the
+77:12 
+
+77:12 software development okay for that
+77:14 
+
+77:14 sprint. Okay,
+77:17 
+
+77:17 that's why uh in the past uh people tend
+77:21 
+
+77:21 to visualize uh uh the productivities of
+77:25 
+
+77:25 the team using a sprint burndown chart.
+77:28 
+
+77:28 Okay. So basically the sprint burnd down
+77:31 
+
+77:31 chart is the uh the line chart of the x
+77:35 
+
+77:35 and the y- axis here the yaxis uh
+77:38 
+
+77:38 represents the story point remaining in
+77:40 
+
+77:40 the spring backlog okay and the the
+77:43 
+
+77:43 x-axis represents the day okay that we
+77:46 
+
+77:46 have already uh uh start okay let's say
+77:51 
+
+77:51 I work in a sprint I have a 100 story
+77:55 
+
+77:55 point that I need to work okay and I
+77:58 
+
+77:58 need to finish everything within 10 day.
+78:01 
+
+78:01 Okay. And then you actually can track
+78:04 
+
+78:04 okay the project that progress that's
+78:06 
+
+78:06 the trajectory the prediction okay that
+78:09 
+
+78:09 okay this is the the ideal line that we
+78:11 
+
+78:11 should follow. It should not be like uh
+78:14 
+
+78:14 uh down curve like too too much curve so
+78:18 
+
+78:18 that uh the maybe the project the team
+78:22 
+
+78:22 is burned out that kind of thing right
+78:23 
+
+78:23 but it should be like neutral okay space
+78:26 
+
+78:26 and p that kind of thing and then you
+78:28 
+
+78:28 have another line the red line actually
+78:30 
+
+78:30 represents the actual progress of the
+78:32 
+
+78:32 team okay on the first day I start we
+78:36 
+
+78:36 start from the 90 story point here on
+78:38 
+
+78:38 the first day I haven't complete
+78:40 
+
+78:40 anything but for by uh uh by the end of
+78:43 
+
+78:43 the day one when I start the day two the
+78:45 
+
+78:45 majorities of the story point have been
+78:48 
+
+78:48 completed like uh for example what is
+78:50 
+
+78:50 that 15 roughly 15 here right have been
+78:52 
+
+78:52 completed and then you can track the
+78:54 
+
+78:54 progress whether you are on the right
+78:56 
+
+78:56 track or not okay and or when you are at
+78:59 
+
+78:59 risk that can't okay that's the main
+79:02 
+
+79:02 goal of the sprint uh burndasha okay so
+79:06 
+
+79:06 please remember that stories don't leave
+79:09 
+
+79:09 the backlog until they meet your team uh
+79:11 
+
+79:11 definitions of that. Okay. What I mean
+79:13 
+
+79:13 is that when you come uh finish the the
+79:17 
+
+79:17 sprint, sorry, sorry. When you start the
+79:19 
+
+79:19 sprint and complete a user story, the
+79:22 
+
+79:22 story should not be considered as
+79:24 
+
+79:24 completed until that user story meet the
+79:28 
+
+79:28 definitions of done. I'm going to talk
+79:30 
+
+79:30 about what is the definitions of done
+79:31 
+
+79:31 later on. Okay. For example,
+79:34 
+
+79:34 I have a feature uh yeah addition in the
+79:39 
+
+79:39 calculator application. Okay. I
+79:41 
+
+79:41 developed the I I told my manager, okay,
+79:44 
+
+79:44 hey boss, I uh complete the uh the add
+79:48 
+
+79:48 button already. Okay, 1 + 1 equal to I
+79:50 
+
+79:50 test something already done. Okay, I
+79:53 
+
+79:53 completed and then it's not considered
+79:56 
+
+79:56 as complete. Let's say let's assume that
+79:59 
+
+79:59 the definitions of done uh say that oh
+80:02 
+
+80:02 yeah the button uh add button should be
+80:05 
+
+80:05 placed here so that uh user can you know
+80:08 
+
+80:08 use it easily is is like user friendly
+80:11 
+
+80:11 UI that kind of thing yeah I placed at
+80:14 
+
+80:14 the wrong place so it's not considered
+80:15 
+
+80:15 done that's why uh from the HI
+80:18 
+
+80:18 perspective right as a good project
+80:20 
+
+80:20 manager you may want to uh how can I say
+80:24 
+
+80:24 come up with the definitions of done or
+80:27 
+
+80:27 the acceptant test criteria or in
+80:30 
+
+80:30 general you need to think about how does
+80:32 
+
+80:32 the success of the project look like.
+80:34 
+
+80:34 Okay, but as a feature you may need to
+80:37 
+
+80:37 think about how how does the success of
+80:39 
+
+80:39 the feature look like. Okay. And for the
+80:43 
+
+80:43 plus button or addition button here, you
+80:46 
+
+80:46 may want to say that yeah, as a end
+80:48 
+
+80:48 user, I should be be able to uh do the
+80:51 
+
+80:51 mathematic operations using the add uh
+80:54 
+
+80:54 operation. Okay. In a complex way that
+80:58 
+
+80:58 can uh uh uh like you know that can uh
+81:03 
+
+81:03 compute up to 100 operations in time
+81:06 
+
+81:06 that kind of thing. This is an example.
+81:08 
+
+81:08 What is the definitions of that? You
+81:10 
+
+81:10 need to think about that. Okay, that's
+81:12 
+
+81:12 an example. All right.
+81:16 
+
+81:16 Um, okay.
+81:19 
+
+81:19 There we go. Okay.
+81:23 
+
+81:23 Activate.
+81:26 
+
+81:26 Present.
+81:28 
+
+81:28 Next.
+81:30 
+
+81:30 So, what is the purpose of prioritizing
+81:34 
+
+81:34 user story? Okay, let's complete this
+81:36 
+
+81:36 one together. Yeah,
+81:39 
+
+81:39 we have four questions left I think.
+81:41 
+
+81:41 Yeah,
+81:45 
+
+81:45 go for it everyone.
+82:25 
+
+82:25 Okay,
+82:27 
+
+82:27 let's see the respond. Okay, so the
+82:28 
+
+82:28 answer, why do we need to prioritize the
+82:31 
+
+82:31 user story? So that uh we want to ensure
+82:34 
+
+82:34 that the most valuable features are
+82:36 
+
+82:36 developed first. Okay, so that's the
+82:38 
+
+82:38 choice beat. Thank you. Okay, 95%.
+82:42 
+
+82:42 I'm glad to see that. Okay. All right.
+82:46 
+
+82:46 Next one. What is the purpose of the
+82:48 
+
+82:48 acceptance criteria in a user story?
+82:54 
+
+82:54 Did I talk about the acceptance
+82:56 
+
+82:56 criteria? No, not yet. Oh dear. Okay.
+82:59 
+
+82:59 Sorry folks. Yeah, let's continue.
+83:03 
+
+83:03 So, we talk about the definitions of
+83:05 
+
+83:05 done. Okay. But before we move on to the
+83:08 
+
+83:08 definitions of done, we need to know
+83:10 
+
+83:10 what is the acceptance criteria. Right?
+83:13 
+
+83:13 As I told you, when we come up with the
+83:15 
+
+83:15 feature, we need to know how does the
+83:17 
+
+83:17 success look like and then we need to
+83:20 
+
+83:20 know I mean you should be able to define
+83:23 
+
+83:23 yeah the acceptance criteria and it
+83:26 
+
+83:26 means the boundaries of a user story and
+83:30 
+
+83:30 it will be used to confirm when the
+83:32 
+
+83:32 software is working as intend. Okay.
+83:34 
+
+83:34 when when do you think that the user
+83:36 
+
+83:36 story is completed? What is the
+83:38 
+
+83:38 criteria? That's what you need to
+83:40 
+
+83:40 describe it now. Okay, in a simple word
+83:43 
+
+83:43 as well, let's take a look
+83:46 
+
+83:46 for a smart home app. Okay, one of the
+83:48 
+
+83:48 user stories could be uh as a home
+83:51 
+
+83:51 owner, I want to be able to dim or
+83:53 
+
+83:53 brighten the indiv individual light
+83:55 
+
+83:55 globes so that I can create my ideal
+83:58 
+
+83:58 aesthetic light. Okay. Okay. So let
+84:01 
+
+84:01 let's think about like smart light uh
+84:03 
+
+84:03 smart home lighting that kind of thing
+84:06 
+
+84:06 and the acceptance criteria for this
+84:08 
+
+84:08 user story could be okay the first the
+84:11 
+
+84:11 user story the user will select a globe
+84:14 
+
+84:14 and then see this wheel okay this wheel
+84:16 
+
+84:16 should be uh should use a slider control
+84:19 
+
+84:19 so that the user has a full range of
+84:21 
+
+84:21 brightness levels available to them.
+84:23 
+
+84:23 Okay. Yeah. User can adjust the
+84:25 
+
+84:25 brightness. Okay. When opening this
+84:28 
+
+84:28 wheel, the initial slider uh position
+84:31 
+
+84:31 should reflect the current brightness of
+84:33 
+
+84:33 the selected globe. Ah, that makes
+84:35 
+
+84:35 sense. Okay. And the time for a light
+84:37 
+
+84:37 globe to respond to a change made by the
+84:39 
+
+84:39 user should be no greater than 1 second.
+84:42 
+
+84:42 That's the non-functional aspect of this
+84:45 
+
+84:45 requirement, right? Of this feature.
+84:47 
+
+84:47 That's really good. This is a very good
+84:50 
+
+84:50 acceptance criteria. When you define the
+84:52 
+
+84:52 criteria as a tester, it is so easy for
+84:55 
+
+84:55 me. then how to test it, right? Okay.
+84:58 
+
+84:58 Make make sense. Okay, everyone. Yeah,
+85:01 
+
+85:01 super clear. Let's uh see more examples.
+85:05 
+
+85:05 All right.
+85:07 
+
+85:07 Okay. Let's say as a customer I want to
+85:10 
+
+85:10 check uh the balance of my bank account
+85:12 
+
+85:12 so that I can perform uh the
+85:14 
+
+85:14 transaction. Okay. So time perform the
+85:17 
+
+85:17 transaction here uh I would say is about
+85:20 
+
+85:20 withdraw or the deposit uh operation.
+85:24 
+
+85:24 Okay. For the bank account. So the c uh
+85:26 
+
+85:26 acceptant criteria here could be first
+85:30 
+
+85:30 customer log in before checking the
+85:32 
+
+85:32 balance definitely and the balance for
+85:34 
+
+85:34 all account should be displayed that
+85:36 
+
+85:36 kind of thing right okay next as a
+85:39 
+
+85:39 example three as a customer I want to
+85:42 
+
+85:42 transfer money from my account to
+85:44 
+
+85:44 another bank account so that I don't
+85:46 
+
+85:46 need to go to the bank for making such
+85:50 
+
+85:50 transactions okay uh I would say the so
+85:54 
+
+85:54 that could be better Okay. So the
+85:57 
+
+85:57 acceptance criteria here uh first
+85:60 
+
+85:60 customer log in before transferring the
+86:02 
+
+86:02 amount system check the receivers's
+86:04 
+
+86:04 account number and validate it prior uh
+86:08 
+
+86:08 to performing the transactions if okay
+86:12 
+
+86:12 the local account balance is updated and
+86:14 
+
+86:14 displayed. Okay system update both
+86:17 
+
+86:17 account concurrently. Okay this is an
+86:19 
+
+86:19 examples of the uh acceptance criteria.
+86:22 
+
+86:22 Okay. But what exactly is the
+86:24 
+
+86:24 definitions of that? Right. Okay. So
+86:27 
+
+86:27 when
+86:29 
+
+86:29 uh when you want to uh deliver the
+86:32 
+
+86:32 feature this kind of criteria or uh
+86:35 
+
+86:35 should be met. Okay. It's more like
+86:37 
+
+86:37 behavior of the feature. But it doesn't
+86:40 
+
+86:40 mean that once the behavior uh the when
+86:45 
+
+86:45 once the feature is uh behave as intent
+86:48 
+
+86:48 it doesn't consider as done. Okay. So
+86:52 
+
+86:52 definitions of done you write down the
+86:54 
+
+86:54 criteria. Uh how do you consider that
+86:57 
+
+86:57 feature is done? Okay. And done here it
+87:00 
+
+87:00 means that okay uh this is an example
+87:04 
+
+87:04 right? Do you assume your code is done
+87:07 
+
+87:07 once you finish typing it like you know?
+87:09 
+
+87:09 No not really right. Uh done. Okay. An
+87:13 
+
+87:13 examples of done. Do we have it? No.
+87:16 
+
+87:16 Where is it? Okay. I can give you an
+87:20 
+
+87:20 examples of the definitions of done.
+87:22 
+
+87:22 Okay. Um for example, that feature
+87:26 
+
+87:26 should meet the test coverage above 99%.
+87:31 
+
+87:31 Okay. The feature uh that the button
+87:35 
+
+87:35 should have a response time less than 1
+87:38 
+
+87:38 second. Okay? Like it should be
+87:39 
+
+87:39 quantifiable. List down the definitions
+87:42 
+
+87:42 of done. How do you consider that
+87:44 
+
+87:44 feature to be done? Think about that.
+87:46 
+
+87:46 Okay? All right. Let's take a look at
+87:50 
+
+87:50 the definitions of done of ah here's an
+87:52 
+
+87:52 example of the moodle learning
+87:55 
+
+87:55 management system. Okay, you have
+87:57 
+
+87:57 Moodle. You are using Moodle. You I I
+87:60 
+
+87:60 give this example before uh long times
+88:02 
+
+88:02 ago that uh we have a vision. This is a
+88:06 
+
+88:06 goal. What how how does the expected
+88:09 
+
+88:09 outcome look like? Okay, we want to
+88:11 
+
+88:11 increase the student retention, improve
+88:14 
+
+88:14 the student uh satisfaction scores and
+88:16 
+
+88:16 things like that. All right, we have two
+88:19 
+
+88:19 key features here. Okay, streamlining
+88:21 
+
+88:21 the course creation or personalized
+88:24 
+
+88:24 learning pathway blah blah blah. So we
+88:27 
+
+88:27 for for the streamlining course creation
+88:30 
+
+88:30 okay I uh what is that what is this user
+88:33 
+
+88:33 story as an educator I want to be able
+88:36 
+
+88:36 to easily create or manage quiz okay
+88:38 
+
+88:38 within the IMS so that I can access
+88:41 
+
+88:41 student understanding of the course
+88:43 
+
+88:43 material this is an example and the
+88:46 
+
+88:46 acceptance criteria here right an
+88:48 
+
+88:48 example is that first the platform
+88:50 
+
+88:50 should allow educators to upload various
+88:53 
+
+88:53 uh file types including docu document
+88:55 
+
+88:55 videos and the presentation. Educators
+88:58 
+
+88:58 should be able to create a quiz
+88:60 
+
+88:60 definitely okay with different types of
+89:02 
+
+89:02 equation MCQ multiplechoice open and
+89:05 
+
+89:05 whatsoever and set the due date for the
+89:07 
+
+89:07 assignment. Okay. And then there should
+89:10 
+
+89:10 be an intuitive interface for organizing
+89:12 
+
+89:12 the course materials and the modules and
+89:14 
+
+89:14 things like that. Okay. So the feature
+89:17 
+
+89:17 is very big. The acceptance criteria for
+89:20 
+
+89:20 this uh this uh user story could be
+89:23 
+
+89:23 around here right that uh I can create
+89:27 
+
+89:27 the course I can manage the course
+89:28 
+
+89:28 upload the file and create a quiz and
+89:30 
+
+89:30 things like that but once I implement
+89:32 
+
+89:32 everything here does it consider as done
+89:35 
+
+89:35 okay that's a question so no right
+89:38 
+
+89:38 suppose you are a technical team leader
+89:40 
+
+89:40 then you are responsible for defining
+89:42 
+
+89:42 the done criteria of the team and you
+89:46 
+
+89:46 need to list okay at least three check
+89:48 
+
+89:48 that you would recommend an example here
+89:50 
+
+89:50 could be okay automate test coverage
+89:52 
+
+89:52 should be greater than or ego 80%. The
+89:56 
+
+89:56 llinter tool uh executed with no warning
+89:59 
+
+89:59 at all. All right.
+90:01 
+
+90:01 And the UX designer has approved the
+90:03 
+
+90:03 change in the front end. The theme
+90:06 
+
+90:06 should be aligned with the uh the main
+90:08 
+
+90:08 application the color scheme whatsoever
+90:10 
+
+90:10 aligned with the policy.
+90:13 
+
+90:13 The code should be reviewed by at least
+90:15 
+
+90:15 uh one other team member. uh the code
+90:18 
+
+90:18 was merged uh into the development
+90:20 
+
+90:20 branch so that we uh so that we consider
+90:24 
+
+90:24 it as done. We ship the feature. Okay.
+90:28 
+
+90:28 All good everyone. Acceptance criteria
+90:31 
+
+90:31 just define the behavior of that feature
+90:34 
+
+90:34 when or how the user should test that
+90:38 
+
+90:38 feature. Okay, it's like user acceptance
+90:40 
+
+90:40 uh criteria that kind of thing. But once
+90:43 
+
+90:43 the user test it, everything works fine.
+90:46 
+
+90:46 It doesn't mean that it is done once if
+90:49 
+
+90:49 you didn't achieve that feature. Okay?
+90:51 
+
+90:51 If you haven't tested, if you haven't
+90:53 
+
+90:53 achieved the high code coverage, that
+90:55 
+
+90:55 kind of thing. Okay? Make sense? Yeah.
+90:60 
+
+90:60 Okay. Now, the real po EV, but I think
+91:05 
+
+91:05 Yep. Let's do
+91:08 
+
+91:08 all
+91:12 
+
+91:12 uh activate
+91:16 
+
+91:16 15
+91:18 
+
+91:18 16
+91:22 
+
+91:22 17
+91:23 
+
+91:23 What is the purpose of the acceptance
+91:25 
+
+91:25 criteria? Sorry.
+91:33 
+
+91:33 All right, there we go. What is the
+91:35 
+
+91:35 purpose of the acceptance criteria
+91:37 
+
+91:37 everyone?
+91:38 
+
+91:38 No, it's locked. Sorry. Go ahead.
+92:31 
+
+92:31 Okay. All right. So, what is the purpose
+92:34 
+
+92:34 of the acceptance criteria in a user
+92:36 
+
+92:36 story? Okay. Let's see the answer.
+92:42 
+
+92:42 Okay. First is not the uh technical
+92:45 
+
+92:45 architecture. Definitely it is uh to
+92:48 
+
+92:48 define the boundaries of the user story.
+92:51 
+
+92:51 Yes. Choice B. Okay. To provide
+92:53 
+
+92:53 marketing slogan. No. Describe the user
+92:56 
+
+92:56 emotional journey. No. 95%. Okay. All
+92:59 
+
+92:59 right. Okay. Good. Very good everyone.
+93:04 
+
+93:04 Uh next. What is the definition of done
+93:07 
+
+93:07 in the software development? All right.
+93:11 
+
+93:11 What is that?
+93:20 
+
+93:20 Thank you everyone. Okay, first of all,
+93:22 
+
+93:22 I really appreciate everyone stay you
+93:24 
+
+93:24 know uh within the lecture nearly two
+93:27 
+
+93:27 hours uh one and a half hour now and you
+93:30 
+
+93:30 guys uh actively participate in the poll
+93:32 
+
+93:32 everywhere and things like that. And now
+93:35 
+
+93:35 uh Zoom just give me a thumbs up uh by
+93:38 
+
+93:38 myself uh by the AI. Okay. Gesture
+93:41 
+
+93:41 recognition for no reason.
+93:46 
+
+93:46 Good. Okay. What is the definitions of
+93:50 
+
+93:50 done uh in software development? Um
+93:55 
+
+93:55 okay, let's go through uh it one by one
+93:58 
+
+93:58 together. A document outlining the task
+94:00 
+
+94:00 to be complete. No, of course not. A
+94:03 
+
+94:03 checklist of criteria that must be met
+94:05 
+
+94:05 for a product increment to be considered
+94:07 
+
+94:07 complete. Definitely. A meeting where
+94:10 
+
+94:10 stakeholder discuss project progress.
+94:12 
+
+94:12 No. A tool used for estimating timeline.
+94:14 
+
+94:14 No, not really. B 100%. BINGO. YES,
+94:17 
+
+94:17 FINALLY. OH, I can't sleep well tonight.
+94:20 
+
+94:20 Sorry everyone.
+94:23 
+
+94:23 Yes. Okay, good. How does the
+94:25 
+
+94:25 definitions of done relate to the user
+94:28 
+
+94:28 story? Go for it.
+94:39 
+
+94:39 How does the definitions of done relate
+94:41 
+
+94:41 to the user stories?
+94:46 
+
+94:46 It specifies the technical
+94:48 
+
+94:48 implementation details of the user
+94:50 
+
+94:50 story.
+95:00 
+
+95:00 Super clear question. Super clear
+95:02 
+
+95:02 answer.
+95:04 
+
+95:04 No ambiguity
+95:06 
+
+95:06 in this question at all.
+95:13 
+
+95:13 All right, I'm going to get another 100.
+95:15 
+
+95:15 Am I correct? 100% correct,
+95:18 
+
+95:18 please.
+95:20 
+
+95:20 I'm too excited. We're going to reveal
+95:23 
+
+95:23 the truth.
+95:25 
+
+95:25 All right. 18. Anyone?
+95:30 
+
+95:30 Don't be afraid. Okay.
+95:36 
+
+95:36 Okay, let's move on. Uh let's see the
+95:39 
+
+95:39 respond. So the answer should be choice
+95:42 
+
+95:42 C. Ah yeah. Okay. So it's not the step
+95:46 
+
+95:46 need to deploy a user story to
+95:48 
+
+95:48 production not like that. Okay. But it
+95:52 
+
+95:52 is more like the criteria that must be
+95:54 
+
+95:54 met. Okay. To be considered as complete
+95:57 
+
+95:57 or to be considered as done. Okay. So
+95:59 
+
+95:59 the step need to deploy a user story to
+96:02 
+
+96:02 a production maybe just uh one word for
+96:05 
+
+96:05 someone that uh they need to deploy it
+96:07 
+
+96:07 right or ship it to the production. So
+96:09 
+
+96:09 it's not really the step. Yeah. Okay. Um
+96:14 
+
+96:14 next question. Ah how's the lecture
+96:16 
+
+96:16 today? Go for it guys. Right. Maybe I
+96:19 
+
+96:19 will continue the
+96:22 
+
+96:22 I need to activate. Yeah. So the last
+96:26 
+
+96:26 part here that I really want to
+96:28 
+
+96:28 emphasize is about the usability design
+96:30 
+
+96:30 principles. All right. So why do we need
+96:34 
+
+96:34 to care about the usability design
+96:36 
+
+96:36 principles? First uh if you develop a
+96:39 
+
+96:39 calculator application where the numbers
+96:43 
+
+96:43 or the button in the app is all over the
+96:46 
+
+96:46 place. Who can use that? Right? uh
+96:49 
+
+96:49 because they do not consider the user
+96:52 
+
+96:52 interface, the user experience and
+96:54 
+
+96:54 things like that. That's why we need to
+96:57 
+
+96:57 uh have this kind of principles uh to
+96:59 
+
+96:59 help us in designing a prototype uh so
+97:03 
+
+97:03 that it is intuitive and follow uh human
+97:06 
+
+97:06 intuition and things like that. Okay.
+97:09 
+
+97:09 Okay. Before we begin by the theory,
+97:12 
+
+97:12 okay, a prototype is an early sample of
+97:14 
+
+97:14 the product. Okay. initial prototype of
+97:17 
+
+97:17 a product built to test a concept or
+97:19 
+
+97:19 process or to act as a thing to be
+97:21 
+
+97:21 replicate or learned from. In the past
+97:24 
+
+97:24 20 years ago, people use wireframe.
+97:26 
+
+97:26 Okay. Uh Omni uh like some application I
+97:29 
+
+97:29 forget the name. Okay. They they they
+97:31 
+
+97:31 draw the wireframe. But nowadays you
+97:34 
+
+97:34 have Canva, you have uh lots of tools to
+97:37 
+
+97:37 help you decide uh the uh what's that
+97:40 
+
+97:40 the uh the the mobile the the wireframe
+97:44 
+
+97:44 of the prototype, right? Okay. So
+97:46 
+
+97:46 everything is much easier nowadays
+97:49 
+
+97:49 and in in the industry prototypes are
+97:53 
+
+97:53 mostly the code screen or wireframes
+97:55 
+
+97:55 that show how the whole or the most of
+97:58 
+
+97:58 the software will look like and how the
+97:59 
+
+97:59 flow of the events will occur. So once I
+98:02 
+
+98:02 click this, how does it look like? What
+98:04 
+
+98:04 would be the next frame? That kind of
+98:06 
+
+98:06 thing. It's like you create a movie. And
+98:08 
+
+98:08 there are different types of the
+98:09 
+
+98:09 prototype as well. Could be a
+98:11 
+
+98:11 paperbased, it could be a wireframe, it
+98:13 
+
+98:13 could be a visual design using a
+98:15 
+
+98:15 Photoshop illustrator and things like
+98:17 
+
+98:17 that. But nowadays, I think people just
+98:19 
+
+98:19 use Canva. Okay. Ah, no advertisement
+98:22 
+
+98:22 here. Okay. there are uh lots of
+98:25 
+
+98:25 usability design principles or rules
+98:27 
+
+98:27 that can be followed to decide the the
+98:29 
+
+98:29 the UI better right and within this
+98:33 
+
+98:33 lecture I'm going to focus on the two uh
+98:36 
+
+98:36 principles here don't know no man design
+98:38 
+
+98:38 principles and the Ben Schneiderman
+98:40 
+
+98:40 eight golden rules okay don't know no
+98:43 
+
+98:43 man desire principles they focus on six
+98:46 
+
+98:46 principles here first visibility
+98:48 
+
+98:48 affordance constraint cognitive a
+98:51 
+
+98:51 transfer effect and the Natural mapping
+98:54 
+
+98:54 natural mapping okay let's start with
+98:56 
+
+98:56 the first one visibility relevant
+98:59 
+
+98:59 objects uh should be in view and obvious
+99:01 
+
+99:01 to recognize let's say I develop a
+99:04 
+
+99:04 grammarly uh in the uh for the chrome
+99:06 
+
+99:06 extension if I just have the plain text
+99:10 
+
+99:10 uh in the same format as uh remind me
+99:13 
+
+99:13 later who's going to click the install
+99:15 
+
+99:15 does it make sense that's why uh from
+99:18 
+
+99:18 the UIUX perspective we need to make uh
+99:21 
+
+99:21 this button like really highlight and
+99:24 
+
+99:24 make it clear or make it obvious, make
+99:26 
+
+99:26 it visible to the end user so that they
+99:29 
+
+99:29 can just click download, right? Click
+99:31 
+
+99:31 the install the Grammarly app in now
+99:33 
+
+99:33 that kind of thing. Okay, affordance.
+99:36 
+
+99:36 Okay, affordance is about the appearance
+99:39 
+
+99:39 of an object should indicate how it
+99:41 
+
+99:41 should be used. Okay, for example, a
+99:44 
+
+99:44 button that change color when hover over
+99:46 
+
+99:46 to suggest that it can be clicked. Let's
+99:49 
+
+99:49 say if I uh move my mouse and uh go over
+99:54 
+
+99:54 the button here and if there's no action
+99:57 
+
+99:57 or respond at all, right? It means that
+99:60 
+
+99:60 is that a click button or what? Right?
+100:02 
+
+100:02 Like I I just have no idea. Okay? That's
+100:04 
+
+100:04 why uh if you use MacBook or or window
+100:08 
+
+100:08 maybe let's say if you
+100:11 
+
+100:11 select the files and move everything to
+100:13 
+
+100:13 the trash, you will hear the sound.
+100:16 
+
+100:16 Okay? It's like yeah all the files go to
+100:18 
+
+100:18 the bin. Okay. So that's the affordance
+100:21 
+
+100:21 uh one part of the principle right
+100:25 
+
+100:25 and constraint. Okay you should limit
+100:28 
+
+100:28 the possible actions of an object as
+100:31 
+
+100:31 much as possible and a good UI you
+100:33 
+
+100:33 should prevent user making errors. Okay,
+100:36 
+
+100:36 for example,
+100:38 
+
+100:38 uh when you uh set up the password, I
+100:42 
+
+100:42 think okay, based on the some policy,
+100:45 
+
+100:45 you need to meet uh your password need
+100:47 
+
+100:47 to meet this criteria, right? First uh
+100:50 
+
+100:50 have at least one lower case, have at
+100:52 
+
+100:52 least one capital letter, have at least
+100:55 
+
+100:55 one number, have blah blah blah ABCD
+100:57 
+
+100:57 like so many criteria. And as an end
+100:59 
+
+100:59 user without this kind of uh constraint
+101:02 
+
+101:02 popup that actually inform the user uh
+101:06 
+
+101:06 whether my password actually meet the
+101:08 
+
+101:08 criteria or not, right? You would have
+101:10 
+
+101:10 no idea where like when you're going to
+101:12 
+
+101:12 be able to create that password. Okay?
+101:15 
+
+101:15 Like forever, I'm pretty sure. But once
+101:17 
+
+101:17 you have the password, you know the
+101:19 
+
+101:19 criteria, then I can come up with a
+101:22 
+
+101:22 password like in a click, right? Okay, I
+101:24 
+
+101:24 need one more lower case, I need one
+101:26 
+
+101:26 more capital letter. All done, right?
+101:28 
+
+101:28 Okay, so constraint you need to uh you
+101:31 
+
+101:31 should consider this kind of design
+101:33 
+
+101:33 principles. Okay, constraint as uh when
+101:35 
+
+101:35 you decide the prototype as well.
+101:38 
+
+101:38 Cognitive aids uh feedbacks, okay, is
+101:41 
+
+101:41 about external representations intend to
+101:44 
+
+101:44 gain our attention. All right. Oh, damn.
+101:47 
+
+101:47 Tim Cook call me. Okay. And if there is
+101:49 
+
+101:49 no uh notification or miss call at all.
+101:53 
+
+101:53 Oh, I just missed his call. Oh, dear.
+101:56 
+
+101:56 Okay. I'm going to miss like a billion
+101:58 
+
+101:58 dollar deal here.
+102:00 
+
+102:00 Okay, this is an example. That's why
+102:02 
+
+102:02 when someone call you or with an
+102:05 
+
+102:05 emergency call, something just pop up or
+102:07 
+
+102:07 notify on the screen, right? This is an
+102:09 
+
+102:09 examples of the cognitive aids. Give
+102:12 
+
+102:12 some feedback. give uh uh they want to
+102:14 
+
+102:14 gain your attention. This is really
+102:16 
+
+102:16 important. Okay. That's why iPhone has a
+102:19 
+
+102:19 mechanisms of the uh pop uh the uh the
+102:23 
+
+102:23 the home notification here. Okay.
+102:26 
+
+102:26 All right. Consistency. Okay. Super
+102:30 
+
+102:30 important in everywhere in uh everywhere
+102:33 
+
+102:33 in your life. Okay. You want to transfer
+102:36 
+
+102:36 the learning experience or the
+102:39 
+
+102:39 expectation from one task to another
+102:42 
+
+102:42 task honestly. Okay, we have window.
+102:46 
+
+102:46 Okay, more than 20 years. Let's start
+102:48 
+
+102:48 from window 95. Click the start button,
+102:51 
+
+102:51 you see something. Nowadays, window 11,
+102:54 
+
+102:54 you click the start button, you also see
+102:56 
+
+102:56 something. Okay, same learning
+102:58 
+
+102:58 experience. Everything is transfer from
+103:01 
+
+103:01 20 years ago to nowadays. The only
+103:03 
+
+103:03 change is only the UI. Okay, but the
+103:07 
+
+103:07 experience remain the same. This is so
+103:10 
+
+103:10 important. Okay. Everyone consistency
+103:14 
+
+103:14 don't change things around. Whenever you
+103:16 
+
+103:16 change things around,
+103:19 
+
+103:19 uh nightmare start to happen. Okay.
+103:21 
+
+103:21 Yeah.
+103:23 
+
+103:23 Natural happen uh natural mapping.
+103:25 
+
+103:25 Right. When you design the screen, you
+103:28 
+
+103:28 should uh uh how can I say represent
+103:31 
+
+103:31 that feature or function in a more
+103:35 
+
+103:35 natural way. Okay. Let's say you have a
+103:37 
+
+103:37 brightness and the the the speaker
+103:39 
+
+103:39 volume here. Then what you really want
+103:41 
+
+103:41 to adjust is increase up or down, right?
+103:44 
+
+103:44 So that's a really really natural and
+103:47 
+
+103:47 yeah definitely for some other fancy car
+103:49 
+
+103:49 Mercedes-Benz or BMW they can adjust the
+103:52 
+
+103:52 the seat uh you know automatically like
+103:55 
+
+103:55 power seat power adjust seat then uh you
+103:59 
+
+103:59 have a button that actually reflect uh
+104:02 
+
+104:02 the components of the car seat right
+104:05 
+
+104:05 whether it is a headrest the back or the
+104:07 
+
+104:07 seat itself or the armrest that kind of
+104:10 
+
+104:10 thing and you have like lots of menu
+104:12 
+
+104:12 with the modes set the the the the to
+104:16 
+
+104:16 remember the setting that kind of thing.
+104:18 
+
+104:18 Okay. Really fancy. Yeah. Natural
+104:21 
+
+104:21 mapping.
+104:23 
+
+104:23 Okay. All right. Let's uh see this
+104:26 
+
+104:26 video.
+104:26 
+
+104:26 >> Brunai Norman principle of design is one
+104:29 
+
+104:29 of the best principle of design.
+104:31 
+
+104:31 Norman's idea is to avoid two goals.
+104:34 
+
+104:34 Golf of execution and goal of evalu.
+104:38 
+
+104:38 There are six principles of non Norman.
+104:40 
+
+104:40 The first one is visibility. You just
+104:44 
+
+104:44 need to know what all the options are
+104:46 
+
+104:46 and know straight away how to access all
+104:48 
+
+104:48 of them. This is a good looking
+104:50 
+
+104:50 e-commerce website. But the only
+104:52 
+
+104:52 function you get is search items.
+104:56 
+
+104:56 In e-commerce, there should at least be
+104:59 
+
+104:59 categories options, price range, and a
+105:01 
+
+105:01 card value. But here there are no such
+105:04 
+
+105:04 options available. In the beginning,
+105:07 
+
+105:07 user must scroll all the way to the
+105:10 
+
+105:10 bottom to find the options. Now, let's
+105:13 
+
+105:13 redesign the website to get the
+105:15 
+
+105:15 visibility.
+105:17 
+
+105:17 This is the redesigned website. Here all
+105:20 
+
+105:20 the options that you need for our
+105:22 
+
+105:22 e-commerce website are visible.
+105:24 
+
+105:24 Categories option, department,
+105:27 
+
+105:27 different section of clo clothing are
+105:29 
+
+105:29 available. navigation page
+105:32 
+
+105:32 and shop where you get range of pricing
+105:35 
+
+105:35 options in the left.
+105:38 
+
+105:38 Feedback. Feedback means reaction caused
+105:41 
+
+105:41 by action. There needs to be some
+105:43 
+
+105:43 indication like sound,
+105:48 
+
+105:48 moving dial
+105:50 
+
+105:50 or a spinning rainbow wheel.
+105:53 
+
+105:53 Example here in this payment website a
+105:57 
+
+105:57 user enters his valuable information
+105:59 
+
+105:59 including his credit card number.
+106:02 
+
+106:02 For case one submit button is pressed
+106:05 
+
+106:05 but without any action the website is
+106:08 
+
+106:08 redirected back.
+106:10 
+
+106:10 This can create confusion and panic
+106:12 
+
+106:12 among the users. EC cannot confirm if
+106:16 
+
+106:16 his or payment was successful or not.
+106:18 
+
+106:18 Work case two submit button is pressed.
+106:21 
+
+106:21 Here the loading icon is the feedback
+106:23 
+
+106:23 which assures that the process of the
+106:25 
+
+106:25 transaction is going on.
+106:28 
+
+106:28 >> Let's understand what is affordance
+106:31 
+
+106:31 is the relationship between what
+106:33 
+
+106:33 something looks like and how it is used.
+106:36 
+
+106:36 But designers it means that as soon as
+106:38 
+
+106:38 someone says something they have to know
+106:39 
+
+106:39 how to use it. We automatically learn to
+106:43 
+
+106:43 use screwdriver when it's on our hand.
+106:45 
+
+106:45 In electronic world afordance is widely
+106:48 
+
+106:48 practiced here. Mobile phone has high
+106:51 
+
+106:51 effort. It's easy to figure inly how to
+106:54 
+
+106:54 use it, how to hold mobile phone, how to
+106:57 
+
+106:57 use mobile icons to use mobile
+106:59 
+
+106:59 application. The icon camera here
+107:01 
+
+107:01 clearly makes us understand to click
+107:03 
+
+107:03 photos. Similarly, messaging icon for
+107:05 
+
+107:05 sending messages and so on. Holding
+107:08 
+
+107:08 camera make us clear where we can press
+107:10 
+
+107:10 to click photos.
+107:13 
+
+107:13 Lack of aerence leads to confusion.
+107:16 
+
+107:16 These kind of doors are really
+107:17 
+
+107:17 confusing.
+107:19 
+
+107:19 Mapping are used to determine
+107:21 
+
+107:21 relationship typically between something
+107:23 
+
+107:23 you want to control and the things you
+107:25 
+
+107:25 use to control it.
+107:28 
+
+107:28 Let's go to quick example here. Steering
+107:31 
+
+107:31 of a car is mapped such that turning
+107:33 
+
+107:33 left takes car towards left direction.
+107:35 
+
+107:35 Likewise, turning right makes car to
+107:37 
+
+107:37 drive right.
+107:39 
+
+107:39 The next real world example is stop.
+107:42 
+
+107:42 Here the stop it has four burners and
+107:44 
+
+107:44 there are four switches or dial to
+107:46 
+
+107:46 control four burners. problem here is to
+107:49 
+
+107:49 map different burner with different
+107:50 
+
+107:50 switches.
+107:52 
+
+107:52 So here another stop where mapping is
+107:55 
+
+107:55 pretty clear and we have clear idea
+107:58 
+
+107:58 which switch is used to control which
+108:00 
+
+108:00 burner. This is proper mapping.
+108:05 
+
+108:05 >> Constraints. Constraints are the design
+108:07 
+
+108:07 features that limit the range of
+108:09 
+
+108:09 possible actions or interactions that
+108:11 
+
+108:11 user can take to simplify the interface
+108:13 
+
+108:13 and guide the user to appropriate next
+108:15 
+
+108:15 action. Limitless possibilities often
+108:18 
+
+108:18 leave the user confused. Constraints
+108:20 
+
+108:20 narrow down the set of options user have
+108:22 
+
+108:22 to consider reduce the chances of error
+108:24 
+
+108:24 and make your task easier. There are
+108:27 
+
+108:27 different types of constraints. For
+108:28 
+
+108:28 example, physical constraints. USB
+108:31 
+
+108:31 cables are the charges we use. Some of
+108:32 
+
+108:32 these cables can only go in one way, not
+108:35 
+
+108:35 the other. And about the logical
+108:37 
+
+108:37 constraints, there are times when the
+108:38 
+
+108:38 unavailable menu items are grayed out or
+108:40 
+
+108:40 deactivated. For example, here on the
+108:42 
+
+108:42 Windows Explorer, the best option is
+108:44 
+
+108:44 faded as it is unavailable. Consistency.
+108:48 
+
+108:48 Consistency refers to having similar
+108:49 
+
+108:49 operations and similar elements or
+108:51 
+
+108:51 achieving similar tasks. Systems are
+108:54 
+
+108:54 usable and learnable when similar
+108:55 
+
+108:55 concepts are expressed on similar ways.
+108:58 
+
+108:58 One of the major ways that people learn
+108:59 
+
+108:59 is by discovering patterns. Consistency
+109:02 
+
+109:02 is a key to help users recognize and
+109:05 
+
+109:05 apply patterns. Things that look similar
+109:07 
+
+109:07 should do similar things. For example,
+109:09 
+
+109:09 if we learn that rotating surfaces with
+109:11 
+
+109:11 labels on them are buttons that can be
+109:12 
+
+109:12 pressed, then the next time we see it,
+109:14 
+
+109:14 we will tend to recognize it as a
+109:16 
+
+109:16 pressable button. Inconsistency causes
+109:19 
+
+109:19 confusion because things don't work the
+109:21 
+
+109:21 way user expects them to
+109:27 
+
+109:27 correct. That's right. Okay, that's the
+109:31 
+
+109:31 uh Donald Norman design principles.
+109:33 
+
+109:33 Okay. So the last one I want to
+109:35 
+
+109:35 emphasize uh is the Ben Schneiderman
+109:38 
+
+109:38 eight golden rules. Okay. Um first uh I
+109:42 
+
+109:42 think they are quite similar. We need to
+109:43 
+
+109:43 strive for the consistency. Okay.
+109:46 
+
+109:46 Consistent user interface across the the
+109:48 
+
+109:48 the software system. It should cater for
+109:51 
+
+109:51 the universal usability. It should uh it
+109:54 
+
+109:54 should be like human centric you know uh
+109:58 
+
+109:58 uh it should uh suitable be suitable for
+109:60 
+
+109:60 all range of the users like uh either
+110:02 
+
+110:02 age disability and things like that and
+110:04 
+
+110:04 it should offer informative feedback as
+110:06 
+
+110:06 well give user feedback on their action
+110:08 
+
+110:08 like green thick sound highlighting this
+110:11 
+
+110:11 is quite similar to uh the previous uh
+110:13 
+
+110:13 design principles as well design
+110:16 
+
+110:16 dialogues to you uh closure okay
+110:19 
+
+110:19 feedback or warnings at the end of the
+110:20 
+
+110:20 action okay so then we know Okay. When
+110:23 
+
+110:23 when the when is the end that kind of
+110:25 
+
+110:25 thing. Okay. It should prevent the
+110:27 
+
+110:27 error. Uh that means it's like the
+110:29 
+
+110:29 password. Okay. Uh you should uh we
+110:32 
+
+110:32 should have like some popup that
+110:34 
+
+110:34 actually show uh whether uh I do some
+110:38 
+
+110:38 mistake or not in creating the password.
+110:40 
+
+110:40 Right. It should permit easy reverse
+110:43 
+
+110:43 source of action. Offer an easy way out
+110:46 
+
+110:46 where possible. Change of mind.
+110:47 
+
+110:47 Unsubscribe. For example, uh you work
+110:50 
+
+110:50 you use Microsoft Word. you type
+110:53 
+
+110:53 something, you want to undo things and
+110:55 
+
+110:55 then this is like an easy way of uh
+110:58 
+
+110:58 reverse or some actions as well. Support
+110:60 
+
+111:00 internal locus of control. Give the user
+111:02 
+
+111:02 a sense of control. Let the user
+111:04 
+
+111:04 initiate and control actions. Okay,
+111:06 
+
+111:06 don't let some uh something else uh
+111:08 
+
+111:08 control you. Reduce the short-term
+111:10 
+
+111:10 memory load. Don't make navigation and
+111:14 
+
+111:14 task excessively complex. You should use
+111:17 
+
+111:17 meaningful pneumonics uh icons or
+111:20 
+
+111:20 abbreviations or hint. Right? Okay. To
+111:22 
+
+111:22 to make sure that the design is uh good.
+111:26 
+
+111:26 I think I don't have time to open this
+111:28 
+
+111:28 video. So I'm going to skip and I think
+111:32 
+
+111:32 that's all for the uh lecture uh today
+111:36 
+
+111:36 uh for the week three which is really
+111:37 
+
+111:37 about the requirement analysis. Okay. So
+111:40 
+
+111:40 I got one question uh from the
+111:43 
+
+111:43 uh zoom chat I am about to answer. So
+111:46 
+
+111:46 basically uh can I confirm the due date
+111:49 
+
+111:49 of the assignment one whether it is uh
+111:51 
+
+111:51 30th of March or 27th of March and
+111:54 
+
+111:54 things like that. So uh there's a good
+111:57 
+
+111:57 news okay the good news and the bad news
+111:60 
+
+111:60 okay so initially I really want to set
+112:04 
+
+112:04 uh the deadline to be Monday okay but
+112:07 
+
+112:07 due to the mood limitation and the
+112:10 
+
+112:10 faculty policy I cannot set that that's
+112:13 
+
+112:13 why I uh asked uh the head tutors or the
+112:17 
+
+112:17 team okay let's finalize the assessment
+112:19 
+
+112:19 one and set the deadline to be uh Friday
+112:22 
+
+112:22 27 instead okay so that's uh the the
+112:26 
+
+112:26 point. Okay. So I think for the
+112:28 
+
+112:28 assessment one uh in conclusion everyone
+112:31 
+
+112:31 need to submit uh by Friday
+112:34 
+
+112:34 about the presentation here. I believe
+112:38 
+
+112:38 that
+112:40 
+
+112:40 you will do the presentation
+112:42 
+
+112:42 uh during the workshop session. Okay. So
+112:46 
+
+112:46 that means it will happen on week five.
+112:49 
+
+112:49 Does it make sense? Okay. So it will be
+112:51 
+
+112:51 in class evaluation presentation
+112:54 
+
+112:54 uh but the the assessment one itself
+112:58 
+
+112:58 need to be submit on Friday. Okay. 27th
+113:01 
+
+113:01 of March. Okay. Is that clear everyone?
+113:16 
+
+113:16 Yes.
+113:18 
+
+113:18 Any
+113:21 
+
+113:21 questions?
+113:30 
+
+113:30 Okay, another question. In assignment
+113:34 
+
+113:34 one, there is a profile function. What
+113:36 
+
+113:36 do user status and activity history
+113:39 
+
+113:39 mean? I think this question let's ask in
+113:41 
+
+113:41 EDM. Okay. The the tutors will give you
+113:46 
+
+113:46 the answer. Okay. Yep. All right. Looks
+113:50 
+
+113:50 like everything is so good. Uh, and
+113:53 
+
+113:53 everyone is happy. So, I'm going to wrap
+113:56 
+
+113:56 up the lecture today. I hope everyone
+113:59 
+
+113:59 have a great uh rest of the day. Enjoy
+114:01 
+
+114:01 the rest of the week and see you
+114:03 
+
+114:03 everyone again next week. Bye-bye.

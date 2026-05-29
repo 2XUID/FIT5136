@@ -1,0 +1,6 @@
+strike_id,student_account_id,strike_type,occurred_at,reason
+STRIKE-DEMO-S2-1,student-002,LATE_CANCELLATION,2026-05-06T15:54:56,Demo existing late-cancellation strike
+STRIKE-DEMO-S2-2,student-002,LATE_CANCELLATION,2026-05-07T15:54:56,Demo existing late-cancellation strike
+STRIKE-DEMO-S2-3,student-002,LATE_CANCELLATION,2026-05-08T15:54:56,Demo existing late-cancellation strike
+STRIKE-DEMO-S4-1,student-004,LATE_CANCELLATION,2026-05-07T15:54:56,Demo pre-ban late-cancellation strike
+STRIKE-DEMO-S4-2,student-004,LATE_CANCELLATION,2026-05-08T15:54:56,Demo pre-ban late-cancellation strike

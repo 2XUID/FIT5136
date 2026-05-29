@@ -1,0 +1,4 @@
+room_id,room_name,building,location,room_type,capacity,standard_equipment,characteristics,active
+ROOM-SMALL-1,LTB-G12 Focus Room,Learning and Teaching Building,"Clayton Campus, Ground Floor",SMALL,2,1 table and 2 chairs,Quiet room near library entrance,True
+ROOM-MEDIUM-1,Woodside-204 Collaboration Room,Woodside Building,"Clayton Campus, Level 2",MEDIUM,6,"1 big table, 6 chairs, 1 wall whiteboard",Wall whiteboard and natural light,True
+ROOM-LARGE-1,Caulfield-H801 Project Room,H Building,"Caulfield Campus, Level 8",LARGE,10,"1 meeting room table, 10 chairs, 1 built-in projector",Built-in projector and large meeting table,True

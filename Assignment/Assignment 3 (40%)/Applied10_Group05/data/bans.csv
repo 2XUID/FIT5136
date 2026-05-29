@@ -1,0 +1,2 @@
+ban_id,student_account_id,start_date,end_date,status,reason
+BAN-DEMO-S2-ACTIVE,student-002,2026-05-09,2026-08-07,ACTIVE,Demo 3-strike booking ban
